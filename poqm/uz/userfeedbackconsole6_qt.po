@@ -1,0 +1,1042 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: userfeedbackconsole6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: analytics/analyticsview.cpp:77
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Time Interval"
+msgstr "&Vaqt oraliği"
+
+#: analytics/analyticsview.cpp:88
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Chart Mode"
+msgstr "&Diagramma rejimi"
+
+#: analytics/analyticsview.cpp:126
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: analytics/analyticsview.cpp:258
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export Data"
+msgstr "Maʼlumotlarni eksport qiliş"
+
+#: analytics/analyticsview.cpp:264
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export Failed"
+msgstr "Eksport muvaffaqiyatsiz tugadi"
+
+#: analytics/analyticsview.cpp:264 analytics/analyticsview.cpp:281
+#, qt-format
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Could not open file: %1"
+msgstr "Faylni oçib bölmadi: %1"
+
+#: analytics/analyticsview.cpp:270
+#, qt-format
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Data samples of %1 exported to %2."
+msgstr "%1 maʼlumot namunalari %2 ga eksport qilindi."
+
+#: analytics/analyticsview.cpp:275
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import Data"
+msgstr "Maʼlumotlarni import qiliş"
+
+#: analytics/analyticsview.cpp:281 analytics/analyticsview.cpp:286
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import Failed"
+msgstr "Import muvaffaqiyatsiz tugadi"
+
+#: analytics/analyticsview.cpp:286
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Selected file contains no valid data."
+msgstr "Tanlangan faylda yaroqli maʼlumotlar yöq."
+
+#: analytics/analyticsview.cpp:293
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Data samples imported."
+msgstr "Maʼlumot namunalari import qilindi."
+
+#: analytics/analyticsview.ui:33
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Charts"
+msgstr "Diagrammalar"
+
+#: analytics/analyticsview.ui:41
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Aggregation:"
+msgstr "&Jamlama:"
+
+#: analytics/analyticsview.ui:108
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregated Data"
+msgstr "Jamlangan maʼlumotlar"
+
+#: analytics/analyticsview.ui:118
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Raw Data"
+msgstr "Xom maʼlumotlar"
+
+#: analytics/analyticsview.ui:138
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Year"
+msgstr "&Yil"
+
+#: analytics/analyticsview.ui:141
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by year."
+msgstr "Maʼlumotlarni yil böyiça jamlaş."
+
+#: analytics/analyticsview.ui:149
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Month"
+msgstr "&Oy"
+
+#: analytics/analyticsview.ui:152
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by month."
+msgstr "Maʼlumotlarni oy böyiça jamlaş."
+
+#: analytics/analyticsview.ui:160
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Week"
+msgstr "&Hafta"
+
+#: analytics/analyticsview.ui:163
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by week."
+msgstr "Maʼlumotlarni hafta böyiça jamlaş."
+
+#: analytics/analyticsview.ui:171
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Day"
+msgstr "&Kun"
+
+#: analytics/analyticsview.ui:174
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by day."
+msgstr "Maʼlumotlarni kun böyiça jamlaş."
+
+#: analytics/analyticsview.ui:182
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Export Data..."
+msgstr "Maʼlumotlarni &eksport qiliş..."
+
+#: analytics/analyticsview.ui:185
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export all recorded data."
+msgstr "Barça yozilgan maʼlumotlarni eksport qiliş."
+
+#: analytics/analyticsview.ui:193
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Import Data..."
+msgstr "Maʼlumotlarni &import qiliş..."
+
+#: analytics/analyticsview.ui:196
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import data samples."
+msgstr "Maʼlumot namunalarini import qiliş."
+
+#: analytics/analyticsview.ui:204
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Reload Data"
+msgstr "Maʼlumotlarni &qayta yuklaş"
+
+#: analytics/analyticsview.ui:207
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Refresh data from the server."
+msgstr "Serverdan maʼlumotlarni yangilaş."
+
+#: analytics/analyticsview.ui:218
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Timeline Chart"
+msgstr "&Vaqt şkalasi diagrammasi"
+
+#: analytics/analyticsview.ui:221
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Show development over time."
+msgstr "Vaqt davomidagi özgarişni körsatiş."
+
+#: analytics/analyticsview.ui:232
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Singular Chart"
+msgstr "&Yagona diagramma"
+
+#: analytics/analyticsview.ui:235
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Show chart for a single time interval."
+msgstr "Bitta vaqt oraliği uçun diagrammani körsatiş."
+
+#: analytics/analyticsview.ui:243
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export &Chart..."
+msgstr "&Diagrammani eksport qiliş..."
+
+#: analytics/analyticsview.ui:246
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export the current chart as image, SVG or PDF."
+msgstr "Joriy diagrammani rasm, SVG yoki PDF sifatida eksport qiliş."
+
+#: analytics/chartexportdialog.cpp:50
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Export Chart"
+msgstr "Diagrammani eksport qiliş"
+
+#: analytics/chartexportdialog.ui:14
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#: analytics/chartexportdialog.ui:22
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "F&ile name:"
+msgstr "&Fayl nomi:"
+
+#: analytics/chartexportdialog.ui:35
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "..."
+msgstr "..."
+
+#: analytics/chartexportdialog.ui:44
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "I&mage"
+msgstr "&Rasm"
+
+#: analytics/chartexportdialog.ui:56
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "W&idth:"
+msgstr "&Kengligi:"
+
+#: analytics/chartexportdialog.ui:66 analytics/chartexportdialog.ui:92
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "px"
+msgstr "px"
+
+#: analytics/chartexportdialog.ui:82
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Height:"
+msgstr "Balandligi:"
+
+#: analytics/chartexportdialog.ui:110
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "SV&G"
+msgstr "SV&G"
+
+#: analytics/chartexportdialog.ui:117
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "P&DF"
+msgstr "P&DF"
+
+#: analytics/totalaggregator.cpp:34
+msgctxt "KUserFeedback::Console::TotalAggregator|"
+msgid "Samples"
+msgstr "Namunalar"
+
+#: connectdialog.cpp:25
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: connectdialog.ui:14
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Connect To Analytics Server"
+msgstr "Tahlil serveriga ulaniş"
+
+#: connectdialog.ui:22
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Server &name:"
+msgstr "Server &nomi:"
+
+#: connectdialog.ui:32
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "&User name:"
+msgstr "&Foydalanuvçi nomi:"
+
+#: connectdialog.ui:45
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "P&assword:"
+msgstr "P&arol:"
+
+#: connectdialog.ui:78
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Server UR&L:"
+msgstr "Server UR&L manzili:"
+
+#: jobs/handshakejob.cpp:26
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Connected to %1."
+msgstr "%1 ga ulandi."
+
+#: jobs/handshakejob.cpp:55
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Incompatible protocol: %1."
+msgstr "Mos kelmaydigan protokol: %1."
+
+#: jobs/handshakejob.cpp:62
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Updated database schema from version %1 to %2."
+msgstr "Maʼlumotlar bazasi sxemasi %1 versiyadan %2 versiyaga yangilandi."
+
+#: jobs/productexportjob.cpp:36
+msgctxt "KUserFeedback::Console::ProductExportJob|"
+msgid "Product not found."
+msgstr "Mahsulot topilmadi."
+
+#: jobs/productexportjob.cpp:63 jobs/productexportjob.cpp:83
+#: jobs/productexportjob.cpp:103
+#, qt-format
+msgctxt "KUserFeedback::Console::ProductExportJob|"
+msgid "Could not open file: %1"
+msgstr "Faylni oçib bölmadi: %1"
+
+#: jobs/productimportjob.cpp:37
+#, qt-format
+msgctxt "KUserFeedback::Console::ProductImportJob|"
+msgid "Unable to open file: %1"
+msgstr "Faylni oçib bölmadi: %1"
+
+#: jobs/productimportjob.cpp:43
+msgctxt "KUserFeedback::Console::ProductImportJob|"
+msgid "Invalid product schema file."
+msgstr "Mahsulot sxemasi fayli yaroqsiz."
+
+#: jobs/securityscanjob.cpp:54
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "No issues found."
+msgstr "Muammolar topilmadi."
+
+#: jobs/securityscanjob.cpp:75
+#, qt-format
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "Access to %1 is not protected!"
+msgstr "%1 ga kiriş himoyalanmagan!"
+
+#: jobs/securityscanjob.cpp:78
+#, qt-format
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "Access to %1 is protected (%2)."
+msgstr "%1 ga kiriş himoyalangan (%2)."
+
+#: mainwindow.cpp:80 mainwindow.cpp:142
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Unsaved Schema Changes"
+msgstr "Saqlanmagan sxema özgarişlari"
+
+#: mainwindow.cpp:81
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"You have unsaved changes in the schema editor. Do you really want to close "
+"it and discard your changes?"
+msgstr ""
+"Sxema muharririda saqlanmagan özgarişlar mavjud. Rostdan ham uni yopib, "
+"özgarişlarni bekor qilmoqçimisiz?"
+
+#: mainwindow.cpp:130
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "About User Feedback Console"
+msgstr "Foydalanuvçi fikr-mulohaza konsoli haqida"
+
+#: mainwindow.cpp:130
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"Version: %1\n"
+"License: MIT\n"
+"Copyright ⓒ 2017 Volker Krause <vkrause@kde.org>"
+msgstr ""
+"Versiya: %1\n"
+"Litsenziya: MIT\n"
+"Mualliflik huquqi ⓒ 2017 Volker Krause <vkrause@kde.org>"
+
+#: mainwindow.cpp:143
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"You have unsaved changes in the schema editor, do you really want to open "
+"another product and discard your changes?"
+msgstr ""
+"Sxema muharririda saqlanmagan özgarişlar mavjud, rostdan ham boşqa "
+"mahsulotni oçib, özgarişlarni bekor qilmoqçimisiz?"
+
+#: mainwindow.cpp:172
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Usage ratio of the analytics view, survey editor and schema editor."
+msgstr ""
+"Tahlil körinişi, sörovnoma muharriri va sxema muharriridan foydalaniş "
+"nisbati."
+
+#: mainwindow.cpp:219
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Connection Failure"
+msgstr "Ulaniş xatoligi"
+
+#: mainwindow.cpp:219
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Failed to connect to server: %1"
+msgstr "Serverga ulanib bölmadi: %1"
+
+#: mainwindow.cpp:226
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Add New Product"
+msgstr "Yangi mahsulot qöşiş"
+
+#: mainwindow.cpp:226
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product Identifier:"
+msgstr "Mahsulot identifikatori:"
+
+#: mainwindow.cpp:248
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Delete Product"
+msgstr "Mahsulotni öçiriş"
+
+#: mainwindow.cpp:249
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Do you really want to delete product %1 with all its data?"
+msgstr "Rostdan ham %1 mahsulotini barça maʼlumotlari bilan öçirmoqçimisiz?"
+
+#: mainwindow.cpp:266
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Product"
+msgstr "Mahsulotni import qiliş"
+
+#: mainwindow.cpp:272 mainwindow.cpp:278 mainwindow.cpp:297
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Failed"
+msgstr "Import muvaffaqiyatsiz tugadi"
+
+#: mainwindow.cpp:272 mainwindow.cpp:297
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Could not open file."
+msgstr "Faylni oçib bölmadi."
+
+#: mainwindow.cpp:278
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import error: %1"
+msgstr "Import xatosi: %1"
+
+#: mainwindow.cpp:281
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product imported successfully."
+msgstr "Mahsulot muvaffaqiyatli import qilindi."
+
+#: mainwindow.cpp:291
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Product"
+msgstr "Mahsulotni eksport qiliş"
+
+#: mainwindow.cpp:303
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Failed"
+msgstr "Eksport muvaffaqiyatsiz tugadi"
+
+#: mainwindow.cpp:303
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export error: %1"
+msgstr "Eksport xatosi: %1"
+
+#: mainwindow.cpp:306
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product exported successfully."
+msgstr "Mahsulot muvaffaqiyatli eksport qilindi."
+
+#: mainwindow.cpp:355
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Unsaved Changes"
+msgstr "Saqlanmagan özgarişlar"
+
+#: mainwindow.cpp:356
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"There are unsaved changes in the schema editor. Do you want to discard them "
+"and close the application?"
+msgstr ""
+"Sxema muharririda saqlanmagan özgarişlar mavjud. Ularni bekor qilib ilovani "
+"yopmoqçimisiz?"
+
+#: mainwindow.ui:14
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "User Feedback Console"
+msgstr "Foydalanuvçi fikr-mulohaza konsoli"
+
+#: mainwindow.ui:50
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&File"
+msgstr "&Fayl"
+
+#: mainwindow.ui:58
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Pro&ducts"
+msgstr "Mah&sulotlar"
+
+#: mainwindow.ui:67
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Survey"
+msgstr "&Sörovnoma"
+
+#: mainwindow.ui:72
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Anal&ytics"
+msgstr "&Tahlil"
+
+#: mainwindow.ui:77
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Help"
+msgstr "&Yordam"
+
+#: mainwindow.ui:85
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "S&chema"
+msgstr "S&xema"
+
+#: mainwindow.ui:90
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Window"
+msgstr "&Oyna"
+
+#: mainwindow.ui:95
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&View"
+msgstr "&Köriniş"
+
+#: mainwindow.ui:113
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Log Messages"
+msgstr "Jurnal xabarlari"
+
+#: mainwindow.ui:132
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Products"
+msgstr "Mahsulotlar"
+
+#: mainwindow.ui:160
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "View Toolbar"
+msgstr "Köriniş asboblar paneli"
+
+#: mainwindow.ui:186
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Connect to Server..."
+msgstr "Serverga &ulaniş..."
+
+#: mainwindow.ui:189
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Connect to analytics server."
+msgstr "Tahlil serveriga ulaniş."
+
+#: mainwindow.ui:192
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "F2"
+msgstr "F2"
+
+#: mainwindow.ui:200
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Quit"
+msgstr "&Çiqiş"
+
+#: mainwindow.ui:203
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Quit the user feedback console."
+msgstr "Foydalanuvçi fikr-mulohaza konsolidan çiqiş."
+
+#: mainwindow.ui:214
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Add Product..."
+msgstr "Mahsulot &qöşiş..."
+
+#: mainwindow.ui:217
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Add a new product."
+msgstr "Yangi mahsulot qöşiş."
+
+#: mainwindow.ui:225
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Delete Product"
+msgstr "Mahsulotni &öçiriş"
+
+#: mainwindow.ui:228
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Delete product and all associated data."
+msgstr "Mahsulot va unga boğliq barça maʼlumotlarni öçiriş."
+
+#: mainwindow.ui:236
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&About..."
+msgstr "&Haqida..."
+
+#: mainwindow.ui:239
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Information about this program."
+msgstr "Uşbu dastur haqida maʼlumot."
+
+#: mainwindow.ui:247
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Contribute..."
+msgstr "&Hissa qöşiş..."
+
+#: mainwindow.ui:250
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Help to make this application better for you!"
+msgstr "Uşbu ilovani siz uçun yaxşiroq qilişga yordam bering!"
+
+#: mainwindow.ui:261
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Schema"
+msgstr "&Sxema"
+
+#: mainwindow.ui:264
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Edit product telemetry schema."
+msgstr "Mahsulot telemetriya sxemasini tahrirlaş."
+
+#: mainwindow.ui:275
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "S&urveys"
+msgstr "&Sörovnomalar"
+
+#: mainwindow.ui:278
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Manage product surveys."
+msgstr "Mahsulot sörovnomalarini boşqariş."
+
+#: mainwindow.ui:289
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Analytics"
+msgstr "&Tahlil"
+
+#: mainwindow.ui:292
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Analyze product telemetry."
+msgstr "Mahsulot telemetriyasini tahlil qiliş."
+
+#: mainwindow.ui:300
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "User Manual..."
+msgstr "Foydalanuvçi qöllanmasi..."
+
+#: mainwindow.ui:303
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Show the user manual"
+msgstr "Foydalanuvçi qöllanmasini körsatiş"
+
+#: mainwindow.ui:311
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Product..."
+msgstr "Mahsulotni import qiliş..."
+
+#: mainwindow.ui:314
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import product settings and data."
+msgstr "Mahsulot sozlamalari va maʼlumotlarini import qiliş."
+
+#: mainwindow.ui:322
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Product..."
+msgstr "Mahsulotni eksport qiliş..."
+
+#: mainwindow.ui:325
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export all product settings and data."
+msgstr "Barça mahsulot sozlamalari va maʼlumotlarini eksport qiliş."
+
+#: model/aggregationeditormodel.cpp:61
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "<none>"
+msgstr "<yöq>"
+
+#: model/aggregationeditormodel.cpp:90
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Name"
+msgstr "Nomi"
+
+#: model/aggregationeditormodel.cpp:91
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Type"
+msgstr "Turi"
+
+#: model/aggregationeditormodel.cpp:92
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Element"
+msgstr "Element"
+
+#: model/aggregationelementeditmodel.cpp:48
+msgctxt "KUserFeedback::Console::AggregationElementEditModel|"
+msgid "<new element>"
+msgstr "<yangi element>"
+
+#: model/aggregationelementeditmodel.cpp:60
+msgctxt "KUserFeedback::Console::AggregationElementEditModel|"
+msgid "Element"
+msgstr "Element"
+
+#: model/categoryaggregationmodel.cpp:103
+msgctxt "KUserFeedback::Console::CategoryAggregationModel|"
+msgid "[empty]"
+msgstr "[böş]"
+
+#: model/datamodel.cpp:158
+msgctxt "KUserFeedback::Console::DataModel|"
+msgid "Timestamp"
+msgstr "Vaqt belgisi"
+
+#: model/numericaggregationmodel.cpp:78
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Lower Extreme"
+msgstr "Quyi ekstremum"
+
+#: model/numericaggregationmodel.cpp:79
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Lower Quartile"
+msgstr "Quyi kvartil"
+
+#: model/numericaggregationmodel.cpp:80
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Median"
+msgstr "Mediana"
+
+#: model/numericaggregationmodel.cpp:81
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Upper Quartile"
+msgstr "Yuqori kvartil"
+
+#: model/numericaggregationmodel.cpp:82
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Upper Extreme"
+msgstr "Yuqori ekstremum"
+
+#: model/productmodel.cpp:82
+msgctxt "KUserFeedback::Console::ProductModel|"
+msgid "Products"
+msgstr "Mahsulotlar"
+
+#: model/ratiosetaggregationmodel.cpp:87
+msgctxt "KUserFeedback::Console::RatioSetAggregationModel|"
+msgid "[empty]"
+msgstr "[böş]"
+
+#: model/schemamodel.cpp:145
+msgctxt "KUserFeedback::Console::SchemaModel|"
+msgid "Name"
+msgstr "Nomi"
+
+#: model/schemamodel.cpp:146
+msgctxt "KUserFeedback::Console::SchemaModel|"
+msgid "Type"
+msgstr "Turi"
+
+#: model/surveymodel.cpp:110
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Name"
+msgstr "Nomi"
+
+#: model/surveymodel.cpp:111
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "URL"
+msgstr "URL"
+
+#: model/surveymodel.cpp:112
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Active"
+msgstr "Faol"
+
+#: model/surveymodel.cpp:113
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Target"
+msgstr "Maqsad"
+
+#: model/timeaggregationmodel.cpp:153
+msgctxt "KUserFeedback::Console::TimeAggregationModel|"
+msgid "Time"
+msgstr "Vaqt"
+
+#: model/timeaggregationmodel.cpp:154
+msgctxt "KUserFeedback::Console::TimeAggregationModel|"
+msgid "Samples"
+msgstr "Namunalar"
+
+#: schemaeditor/aggregationeditwidget.cpp:99
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Delete Aggregation"
+msgstr "Jamlamani öçiriş"
+
+#: schemaeditor/aggregationeditwidget.cpp:100
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Do you want to delete the currently selected aggregation?"
+msgstr "Hozir tanlangan jamlamani öçirmoqçimisiz?"
+
+#: schemaeditor/aggregationeditwidget.ui:60
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Add"
+msgstr "&Qöşiş"
+
+#: schemaeditor/aggregationeditwidget.ui:67
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: schemaeditor/aggregationeditwidget.ui:83
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Add &Aggregation"
+msgstr "&Jamlama qöşiş"
+
+#: schemaeditor/aggregationeditwidget.ui:86
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Add a new aggregation."
+msgstr "Yangi jamlama qöşiş."
+
+#: schemaeditor/aggregationeditwidget.ui:94
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Delete Aggregation"
+msgstr "Jamlamani &öçiriş"
+
+#: schemaeditor/aggregationeditwidget.ui:97
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Delete the currently selected aggregation."
+msgstr "Hozir tanlangan jamlamani öçiriş."
+
+#: schemaeditor/schemaeditor.cpp:40
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Source Templates"
+msgstr "Manba şablonlari"
+
+#: schemaeditor/schemaeditor.cpp:119
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export Schema"
+msgstr "Sxemani eksport qiliş"
+
+#: schemaeditor/schemaeditor.cpp:125
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export Failed"
+msgstr "Eksport muvaffaqiyatsiz tugadi"
+
+#: schemaeditor/schemaeditor.cpp:125 schemaeditor/schemaeditor.cpp:140
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Could not open file: %1"
+msgstr "Faylni oçib bölmadi: %1"
+
+#: schemaeditor/schemaeditor.cpp:129
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema of %1 exported to %2."
+msgstr "%1 sxemasi %2 ga eksport qilindi."
+
+#: schemaeditor/schemaeditor.cpp:134
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import Schema"
+msgstr "Sxemani import qiliş"
+
+#: schemaeditor/schemaeditor.cpp:140 schemaeditor/schemaeditor.cpp:145
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import Failed"
+msgstr "Import muvaffaqiyatsiz tugadi"
+
+#: schemaeditor/schemaeditor.cpp:145
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Selected file contains no valid product schema."
+msgstr "Tanlangan faylda yaroqli mahsulot sxemasi yöq."
+
+#: schemaeditor/schemaeditor.cpp:153
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema of %1 imported from %2."
+msgstr "%1 sxemasi %2 dan import qilindi."
+
+#: schemaeditor/schemaeditor.ui:33
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema"
+msgstr "Sxema"
+
+#: schemaeditor/schemaeditor.ui:38
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Aggregation"
+msgstr "Jamlama"
+
+#: schemaeditor/schemaeditor.ui:49
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Save Schema"
+msgstr "Sxemani &saqlaş"
+
+#: schemaeditor/schemaeditor.ui:52
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Save changes to the product schema."
+msgstr "Mahsulot sxemasiga kiritilgan özgarişlarni saqlaş."
+
+#: schemaeditor/schemaeditor.ui:60
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Import Schema..."
+msgstr "Sxemani &import qiliş..."
+
+#: schemaeditor/schemaeditor.ui:63
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import a schema for this product."
+msgstr "Uşbu mahsulot uçun sxemani import qiliş."
+
+#: schemaeditor/schemaeditor.ui:71
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Export Schema..."
+msgstr "Sxemani &eksport qiliş..."
+
+#: schemaeditor/schemaeditor.ui:74
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export the schema of this product."
+msgstr "Uşbu mahsulot sxemasini eksport qiliş."
+
+#: schemaeditor/schemaeditwidget.cpp:72
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source"
+msgstr "Manba qöşiş"
+
+#: schemaeditor/schemaeditwidget.cpp:72 schemaeditor/schemaeditwidget.cpp:81
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: schemaeditor/schemaeditwidget.cpp:81
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source Element"
+msgstr "Manba elementini qöşiş"
+
+#: schemaeditor/schemaeditwidget.cpp:96
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete Source"
+msgstr "Manbani öçiriş"
+
+#: schemaeditor/schemaeditwidget.cpp:97
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid ""
+"Do you really want to delete the source '%1', and all recorded data for it?"
+msgstr ""
+"Rostdan ham '%1' manbasini va uning uçun yozilgan barça maʼlumotlarni "
+"öçirmoqçimisiz?"
+
+#: schemaeditor/schemaeditwidget.cpp:102
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete Schema Entry"
+msgstr "Sxema yozuvini öçiriş"
+
+#: schemaeditor/schemaeditwidget.cpp:103
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Do you really want to delete this entry, and all recorded data for it?"
+msgstr ""
+"Rostdan ham uşbu yozuvni va uning uçun yozilgan barça maʼlumotlarni "
+"öçirmoqçimisiz?"
+
+#: schemaeditor/schemaeditwidget.ui:30
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: schemaeditor/schemaeditwidget.ui:33
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete the selected element or entry."
+msgstr "Tanlangan element yoki yozuvni öçiriş."
+
+#: schemaeditor/schemaeditwidget.ui:36
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Del"
+msgstr "Del"
+
+#: schemaeditor/schemaeditwidget.ui:44
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add &Source..."
+msgstr "&Manba qöşiş..."
+
+#: schemaeditor/schemaeditwidget.ui:47
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add a new data source."
+msgstr "Yangi maʼlumot manbasini qöşiş."
+
+#: schemaeditor/schemaeditwidget.ui:55
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source &Element..."
+msgstr "Manba &elementini qöşiş..."
+
+#: schemaeditor/schemaeditwidget.ui:58
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add an element to a data source."
+msgstr "Maʼlumot manbasiga element qöşiş."
+
+#: surveyeditor/surveydialog.ui:14
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "Survey"
+msgstr "Sörovnoma"
+
+#: surveyeditor/surveydialog.ui:22
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: surveyeditor/surveydialog.ui:35
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "&URL:"
+msgstr "&URL:"
+
+#: surveyeditor/surveydialog.ui:50
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "Targeting e&xpression:"
+msgstr "Maqsad &ifodasi:"
+
+#: surveyeditor/surveyeditor.cpp:105
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Delete Survey"
+msgstr "Sörovnomani öçiriş"
+
+#: surveyeditor/surveyeditor.cpp:106
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Do you really want to delete the selected survey?"
+msgstr "Rostdan ham tanlangan sörovnomani öçirmoqçimisiz?"
+
+#: surveyeditor/surveyeditor.ui:45
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Add Survey..."
+msgstr "Sörovnoma &qöşiş..."
+
+#: surveyeditor/surveyeditor.ui:48
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Add new survey."
+msgstr "Yangi sörovnoma qöşiş."
+
+#: surveyeditor/surveyeditor.ui:56
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Delete Survey"
+msgstr "Sörovnomani &öçiriş"
+
+#: surveyeditor/surveyeditor.ui:59
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Delete a survey."
+msgstr "Sörovnomani öçiriş."
+
+#: surveyeditor/surveyeditor.ui:67
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Edit Survey..."
+msgstr "Sörovnomani &tahrirlaş..."
+
+#: surveyeditor/surveyeditor.ui:70
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Edit the currently selected survey."
+msgstr "Hozir tanlangan sörovnomani tahrirlaş."

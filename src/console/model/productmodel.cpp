@@ -127,7 +127,7 @@ void ProductModel::mergeProducts(QVector<Product> &&products)
         const auto end = m_products.size() - 1;
         beginRemoveRows({}, start, end);
         m_products.resize(start);
-        endResetModel();
+        endRemoveRows();
     }
 }
 

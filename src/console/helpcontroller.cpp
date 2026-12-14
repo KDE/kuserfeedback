@@ -68,7 +68,7 @@ bool HelpController::isAvailable()
     if (!d->assistantPath.isEmpty() && !d->qhcPath.isEmpty())
         return true;
 
-    d->assistantPath = QLibraryInfo::location(QLibraryInfo::BinariesPath) + QDir::separator() + QStringLiteral("assistant");
+    d->assistantPath = QLibraryInfo::path(QLibraryInfo::BinariesPath) + QDir::separator() + QStringLiteral("assistant");
     QFileInfo assistFile(d->assistantPath);
     if (!assistFile.isExecutable()) {
         d->assistantPath = QStandardPaths::findExecutable(QStringLiteral("assistant"));

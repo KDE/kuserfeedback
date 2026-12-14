@@ -51,7 +51,7 @@ QVariant AggregationElementModel::data(const QModelIndex& index, int role) const
     if (!index.isValid() || m_elements.isEmpty())
         return {};
 
-    const auto e = m_elements.at(index.row());
+    const auto &e = m_elements.at(index.row());
     switch (role) {
         case Qt::DisplayRole: return e.displayString();
         case Qt::EditRole: return QVariant::fromValue(e);

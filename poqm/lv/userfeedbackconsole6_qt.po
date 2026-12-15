@@ -1,9 +1,10 @@
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2024-01-29 17:03+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -69,7 +70,7 @@ msgstr "Atlasītā datne nesatur derīgus datus."
 #: analytics/analyticsview.cpp:293
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples imported."
-msgstr "Importētie datu paraugi."
+msgstr "Datu paraugi ir importēti."
 
 #: analytics/analyticsview.ui:33
 msgctxt "KUserFeedback::Console::AnalyticsView|"
@@ -99,7 +100,7 @@ msgstr "&Gads"
 #: analytics/analyticsview.ui:141
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Aggregate data by year."
-msgstr "Apkopoti dati pa gadam."
+msgstr "Apkopot datus pa gadiem."
 
 #: analytics/analyticsview.ui:149
 msgctxt "KUserFeedback::Console::AnalyticsView|"
@@ -109,7 +110,7 @@ msgstr "&Mēnesis"
 #: analytics/analyticsview.ui:152
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Aggregate data by month."
-msgstr "Apkopoti dati pa mēnesim."
+msgstr "Apkopot datus pa mēnešiem."
 
 #: analytics/analyticsview.ui:160
 msgctxt "KUserFeedback::Console::AnalyticsView|"
@@ -119,7 +120,7 @@ msgstr "&Nedēļa"
 #: analytics/analyticsview.ui:163
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Aggregate data by week."
-msgstr "Apkopoti dati pa nedēļai."
+msgstr "Apkopot datus pa nedēļām."
 
 #: analytics/analyticsview.ui:171
 msgctxt "KUserFeedback::Console::AnalyticsView|"
@@ -129,7 +130,7 @@ msgstr "&Diena"
 #: analytics/analyticsview.ui:174
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Aggregate data by day."
-msgstr "Apkopoti dati pa dienai."
+msgstr "Apkopot datus pa dienām."
 
 #: analytics/analyticsview.ui:182
 msgctxt "KUserFeedback::Console::AnalyticsView|"
@@ -224,7 +225,7 @@ msgstr "&Platums:"
 #: analytics/chartexportdialog.ui:66 analytics/chartexportdialog.ui:92
 msgctxt "KUserFeedback::Console::ChartExportDialog|"
 msgid "px"
-msgstr "piks."
+msgstr "px"
 
 #: analytics/chartexportdialog.ui:82
 msgctxt "KUserFeedback::Console::ChartExportDialog|"
@@ -292,7 +293,7 @@ msgstr "Nesaderīgs protokols: %1."
 #, qt-format
 msgctxt "KUserFeedback::Console::HandshakeJob|"
 msgid "Updated database schema from version %1 to %2."
-msgstr "Atjaunota datubāzes shēma no %1 versijas uz %2."
+msgstr "Datubāzes shēma atjaunināta no versijas %1 uz %2."
 
 #: jobs/productexportjob.cpp:36
 msgctxt "KUserFeedback::Console::ProductExportJob|"
@@ -326,13 +327,13 @@ msgstr "Nav atrastas problēmas."
 #, qt-format
 msgctxt "KUserFeedback::Console::SecurityScanJob|"
 msgid "Access to %1 is not protected!"
-msgstr "Pieeja pie %1 nav aizsargāta!"
+msgstr "Piekļuve %1 nav aizsargāta!"
 
 #: jobs/securityscanjob.cpp:78
 #, qt-format
 msgctxt "KUserFeedback::Console::SecurityScanJob|"
 msgid "Access to %1 is protected (%2)."
-msgstr "Pieeja pie %1 ir aizsargāta (%2)."
+msgstr "Piekļuve %1 ir aizsargāta (%2)."
 
 #: mainwindow.cpp:80 mainwindow.cpp:142
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -345,7 +346,7 @@ msgid ""
 "You have unsaved changes in the schema editor. Do you really want to close "
 "it and discard your changes?"
 msgstr ""
-"Jums ir nesaglabāts izmaiņas shēmas redaktorā. Vai vēlaties to aizvērt un "
+"Shēmas redaktorā ir nesaglabātas izmaiņas. Vai tiešām vēlaties to aizvērt un "
 "atmest izmaiņas?"
 
 #: mainwindow.cpp:130
@@ -371,14 +372,14 @@ msgid ""
 "You have unsaved changes in the schema editor, do you really want to open "
 "another product and discard your changes?"
 msgstr ""
-"Jums ir nesaglabāts izmaiņās shēmas redaktorā, vai tiešām vēlaties atvērt "
-"citu produktu un atmest veiktās izmaiņas?"
+"Shēmas redaktorā ir nesaglabātas izmaiņas. Vai tiešām vēlaties atvērt citu "
+"produktu un atmest veiktās izmaiņas?"
 
 #: mainwindow.cpp:172
 msgctxt "KUserFeedback::Console::MainWindow|"
 msgid "Usage ratio of the analytics view, survey editor and schema editor."
 msgstr ""
-"Analītiskā skata lietošanas attiecība, aptauju redaktors un shēmas redaktors."
+"Analītikas skata, aptauju redaktora un shēmas redaktora lietošanas attiecība."
 
 #: mainwindow.cpp:219
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -470,8 +471,8 @@ msgid ""
 "There are unsaved changes in the schema editor. Do you want to discard them "
 "and close the application?"
 msgstr ""
-"Shēmas redaktors satur nesaglabātas izmaiņas. Vai vēlaties tās noraidīt un "
-"programmu aizvērt?"
+"Shēmas redaktorā ir nesaglabātas izmaiņas. Vai vēlaties tās atmest un "
+"aizvērt programmu?"
 
 #: mainwindow.ui:14
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -521,7 +522,7 @@ msgstr "&Skats"
 #: mainwindow.ui:113
 msgctxt "KUserFeedback::Console::MainWindow|"
 msgid "Log Messages"
-msgstr "Žurnāla ziņojums"
+msgstr "Žurnāla ziņojumi"
 
 #: mainwindow.ui:132
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -531,7 +532,7 @@ msgstr "Produkti"
 #: mainwindow.ui:160
 msgctxt "KUserFeedback::Console::MainWindow|"
 msgid "View Toolbar"
-msgstr "Skatīt rīkjoslu"
+msgstr "Skata rīkjosla"
 
 #: mainwindow.ui:186
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -596,7 +597,7 @@ msgstr "&Iesaistīties..."
 #: mainwindow.ui:250
 msgctxt "KUserFeedback::Console::MainWindow|"
 msgid "Help to make this application better for you!"
-msgstr "Palīdziet šo programmu izveidot sev labāku!"
+msgstr "Palīdziet padarīt šo programmu jums labāku!"
 
 #: mainwindow.ui:261
 msgctxt "KUserFeedback::Console::MainWindow|"
@@ -821,7 +822,7 @@ msgstr "Avota veidnes"
 #: schemaeditor/schemaeditor.cpp:119
 msgctxt "KUserFeedback::Console::SchemaEditor|"
 msgid "Export Schema"
-msgstr "Eksporta shēma"
+msgstr "Eksportēt shēmu"
 
 #: schemaeditor/schemaeditor.cpp:125
 msgctxt "KUserFeedback::Console::SchemaEditor|"
@@ -853,13 +854,13 @@ msgstr "Imports neizdevās"
 #: schemaeditor/schemaeditor.cpp:145
 msgctxt "KUserFeedback::Console::SchemaEditor|"
 msgid "Selected file contains no valid product schema."
-msgstr "Atlasītā datnes nesatur derīgu produkta shēmu."
+msgstr "Atlasītā datne nesatur derīgu produkta shēmu."
 
 #: schemaeditor/schemaeditor.cpp:153
 #, qt-format
 msgctxt "KUserFeedback::Console::SchemaEditor|"
 msgid "Schema of %1 imported from %2."
-msgstr "„%1“ shēma ir importēta uz „%2“."
+msgstr "„%1“ shēma ir importēta no „%2“."
 
 #: schemaeditor/schemaeditor.ui:33
 msgctxt "KUserFeedback::Console::SchemaEditor|"
@@ -953,7 +954,7 @@ msgstr "Dzēst atlasīto elementu vai ierakstu."
 #: schemaeditor/schemaeditwidget.ui:36
 msgctxt "KUserFeedback::Console::SchemaEditWidget|"
 msgid "Del"
-msgstr "Dzēst"
+msgstr "Del"
 
 #: schemaeditor/schemaeditwidget.ui:44
 msgctxt "KUserFeedback::Console::SchemaEditWidget|"

@@ -1,9 +1,10 @@
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2025-01-03 16:18+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -81,7 +82,7 @@ msgstr "Kompilatora informācija"
 #: core/cpuinfosource.cpp:22
 msgctxt "KUserFeedback::CpuInfoSource|"
 msgid "The amount and type of CPUs in the system."
-msgstr "Sistēmas mikroprocesoru daudzums un tips"
+msgstr "Sistēmas mikroprocesoru daudzums un tips."
 
 #: core/cpuinfosource.cpp:35
 msgctxt "KUserFeedback::CpuInfoSource|"
@@ -106,7 +107,7 @@ msgstr "Sistēmas pamatinformācija un lietošanas statistika"
 #: core/feedbackconfiguicontroller.cpp:125
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and basic usage statistics"
-msgstr "Sīkāka sistēmas informācija pamata lietošanas statistika"
+msgstr "Sīkāka sistēmas informācija un pamata lietošanas statistika"
 
 #: core/feedbackconfiguicontroller.cpp:127
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
@@ -125,8 +126,8 @@ msgid ""
 "Share basic system information such as the version of the application and "
 "the operating system"
 msgstr ""
-"Dalīties sistēmas pamatinformāciju, piemēram, programmu un operētājsistēmas "
-"versiju"
+"Dalīties ar sistēmas pamatinformāciju, piemēram, programmas un "
+"operētājsistēmas versiju"
 
 #: core/feedbackconfiguicontroller.cpp:147
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
@@ -152,8 +153,8 @@ msgid ""
 "Share detailed system information and statistics on how often individual "
 "features of the application are used."
 msgstr ""
-"Dalīties ar sīkāku informāciju un statistiku, cik bieži izmantojat "
-"atsevišķas programmu iespējas."
+"Dalīties ar sīkāku informāciju par sistēmu un statistiku, cik bieži "
+"izmantojat atsevišķas programmas iespējas."
 
 #: core/feedbackconfiguicontroller.cpp:166
 #, qt-format
@@ -233,8 +234,8 @@ msgid ""
 "Participate in surveys about %1 whenever one is available (they can be "
 "deferred or skipped)"
 msgstr ""
-"Piedalīties aptaujā par „%1“ ikreiz, kad aptauja ir pieejama (tās iespējams "
-"noraidīt vai izlaist)"
+"Piedalīties aptaujās par „%1“ ikreiz, kad aptauja ir pieejama (tās iespējams "
+"atlikt vai izlaist)"
 
 #: core/localeinfosource.cpp:21
 msgctxt "KUserFeedback::LocaleInfoSource|"
@@ -334,7 +335,7 @@ msgstr "&Datu iesniegšana:"
 #: widgets/feedbackconfigdialog.cpp:32
 msgctxt "KUserFeedback::FeedbackConfigDialog|"
 msgid "Contribute!"
-msgstr "Dod ieguldījumu!"
+msgstr "Sniedziet ieguldījumu!"
 
 #: widgets/feedbackconfigdialog.cpp:33
 msgctxt "KUserFeedback::FeedbackConfigDialog|"
@@ -369,7 +370,7 @@ msgstr ""
 #: widgets/feedbackconfigwidget.ui:33
 msgctxt "KUserFeedback::FeedbackConfigWidget|"
 msgid "Contribute Statistics"
-msgstr "Ieguldījuma statistika"
+msgstr "Sniegt statistiku"
 
 #: widgets/feedbackconfigwidget.ui:107
 msgctxt "KUserFeedback::FeedbackConfigWidget|"
@@ -424,12 +425,12 @@ msgstr ""
 #: widgets/notificationpopup.cpp:73
 msgctxt "KUserFeedback::NotificationPopup|@action:button"
 msgid "Contribute…"
-msgstr "Dod ieguldījumu…"
+msgstr "Sniegt ieguldījumu…"
 
 #: widgets/notificationpopup.cpp:84
 msgctxt "KUserFeedback::NotificationPopup|"
 msgid "We are looking for your feedback!"
-msgstr "Labprāt no Jums saņemsim atgriezenisko saiti!"
+msgstr "Labprāt no jums saņemsim atgriezenisko saiti!"
 
 #: widgets/notificationpopup.cpp:86
 msgctxt "KUserFeedback::NotificationPopup|"
@@ -461,7 +462,7 @@ msgid ""
 "The widget style used by the application, and information about the used "
 "color scheme."
 msgstr ""
-"Programmas izmantotais logdaļas stils un informācija par izmantoto krāsu "
+"Programmas izmantotais logrīku stils un informācija par izmantoto krāsu "
 "shēmu."
 
 #: widgets/styleinfosource.cpp:37

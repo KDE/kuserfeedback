@@ -111,7 +111,7 @@ QJsonObject SchemaEntry::toJsonObject() const
     obj.insert(QStringLiteral("type"), QLatin1String(data_types_table[d->dataType].name));
 
     QJsonArray array;
-    for (const auto &element : qAsConst(d->elements))
+    for (const auto &element : std::as_const(d->elements))
         array.push_back(element.toJsonObject());
     obj.insert(QStringLiteral("elements"), array);
     return obj;

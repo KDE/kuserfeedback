@@ -116,7 +116,8 @@ QByteArray Survey::toJson() const
 QVector<Survey> Survey::fromJson(const QByteArray &data)
 {
     QVector<Survey> surveys;
-    foreach (const auto &v, QJsonDocument::fromJson(data).array()) {
+    const auto array = QJsonDocument::fromJson(data).array();
+    for (const auto &v : array) {
         const auto obj = v.toObject();
         Survey survey;
         survey.setUuid(QUuid(obj.value(QLatin1String("uuid")).toString()));

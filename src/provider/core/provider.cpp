@@ -151,7 +151,7 @@ void ProviderPrivate::load()
         lastEncouragementTime = now;
     }
 
-    foreach (auto source, dataSources) {
+    for (auto source : std::as_const(dataSources)) {
         s->beginGroup(QStringLiteral("Source-") + source->id());
         source->load(s.get());
         s->endGroup();
@@ -176,7 +176,7 @@ void ProviderPrivate::store()
 
     s->endGroup();
 
-    foreach (auto source, dataSources) {
+    for (auto source : std::as_const(dataSources)) {
         s->beginGroup(QStringLiteral("Source-") + source->id());
         source->store(s.get());
         s->endGroup();
@@ -227,7 +227,7 @@ QByteArray ProviderPrivate::jsonData(Provider::TelemetryMode mode) const
 {
     QJsonObject obj;
     if (mode != Provider::NoTelemetry) {
-        foreach (auto source, dataSources) {
+        for (auto source : dataSources) {
             if (!isValidSource(source) || !source->isActive())
                 continue;
             if (mode < source->telemetryMode())
@@ -302,7 +302,7 @@ void ProviderPrivate::submitFinished(QNetworkReply *reply)
     writeAuditLog(lastSubmitTime);
 
     // reset source counters
-    foreach (auto source, dataSources) {
+    for (auto source : std::as_const(dataSources)) {
         s->beginGroup(QStringLiteral("Source-") + source->id());
         source->reset(s.get());
         s->endGroup();
@@ -313,7 +313,7 @@ void ProviderPrivate::submitFinished(QNetworkReply *reply)
     if (it != obj.end() && surveyInterval >= 0) {
         const auto a = it.value().toArray();
         qCDebug(Log) << "received" << a.size() << "surveys";
-        foreach(const auto &s, a) {
+        for (const auto &s : a) {
             const auto survey = SurveyInfo::fromJson(s.toObject());
             if (selectSurvey(survey))
                 break;
@@ -325,7 +325,7 @@ void ProviderPrivate::submitFinished(QNetworkReply *reply)
 
 QVariant ProviderPrivate::sourceData(const QString& sourceId) const
 {
-    foreach (auto src, dataSources) {
+    for (auto src : dataSources) {
         if (src->id() == sourceId)
             return src->data();
     }
@@ -362,7 +362,7 @@ bool ProviderPrivate::selectSurvey(const SurveyInfo &survey) const
 Provider::TelemetryMode ProviderPrivate::highestTelemetryMode() const
 {
     auto mode = Provider::NoTelemetry;
-    foreach (auto src, dataSources)
+    for (auto src : dataSources)
         mode = std::max(mode, src->telemetryMode());
     return mode;
 }
@@ -718,7 +718,7 @@ void ProviderPrivate::writeAuditLog(const QDateTime &dt)
     QDir().mkpath(path);
 
     QJsonObject docObj;
-    foreach (auto source, dataSources) {
+    for (auto source : std::as_const(dataSources)) {
         if (!isValidSource(source) || !source->isActive() || telemetryMode < source->telemetryMode())
             continue;
         QJsonObject obj;

@@ -107,7 +107,8 @@ AnalyticsView::AnalyticsView(QWidget* parent) :
     QSettings settings;
     settings.beginGroup(QStringLiteral("Analytics"));
     const auto aggrSetting = settings.value(QStringLiteral("TimeAggregationMode"), TimeAggregationModel::AggregateMonth).toInt();
-    foreach (auto act, aggrGroup->actions())
+    const auto actions = aggrGroup->actions();
+    for (auto act : actions)
         act->setChecked(act->data().toInt() == aggrSetting);
     m_timeAggregationModel->setAggregationMode(static_cast<TimeAggregationModel::AggregationMode>(aggrSetting));
     settings.endGroup();
@@ -170,7 +171,8 @@ void AnalyticsView::setProduct(const Product& product)
     totalsAggr->setSourceModel(m_timeAggregationModel);
     ui->chartType->addItem(totalsAggr->displayName(), QVariant::fromValue<Aggregator*>(totalsAggr));
 
-    foreach (const auto &aggr, product.aggregations()) {
+    const auto aggregations = product.aggregations();
+    for (const auto &aggr : aggregations) {
         auto aggregator = createAggregator(aggr);
         if (!aggregator)
             continue;

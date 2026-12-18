@@ -47,18 +47,20 @@ QVector<Sample> Sample::fromJson(const QByteArray &json, const Product &product)
     const auto array = QJsonDocument::fromJson(json).array();
     QVector<Sample> samples;
     samples.reserve(array.size());
+    const auto schema = product.schema();
     for (auto it = array.begin(); it != array.end(); ++it) {
         const auto obj = it->toObject();
         Sample s;
         s.d->timestamp = QDateTime::fromString(obj.value(QStringLiteral("timestamp")).toString(), Qt::ISODate);
-        foreach (const auto &entry, product.schema()) {
+        for (const auto &entry : schema) {
             if (!obj.contains(entry.name()))
                 continue;
             switch (entry.dataType()) {
                 case SchemaEntry::Scalar:
                 {
                     const auto entryData = obj.value(entry.name()).toObject();
-                    foreach (const auto &elem, entry.elements()) {
+                    const auto elements = entry.elements();
+                    for (const auto &elem : elements) {
                         if (!entryData.contains(elem.name()))
                             continue;
                         // TODO schema-dependent type conversion
@@ -93,7 +95,8 @@ QVector<Sample> Sample::fromJson(const QByteArray &json, const Product &product)
                     for (auto it = entryMap.begin(); it != entryMap.end(); ++it) {
                         const auto entryData = it.value().toObject();
                         QVariantMap m2;
-                        foreach (const auto &elem, entry.elements()) {
+                        const auto elements = entry.elements();
+                        for (const auto &elem : elements) {
                             if (!entryData.contains(elem.name()))
                                 continue;
                             // TODO schema-dependent type conversion
@@ -114,16 +117,18 @@ QVector<Sample> Sample::fromJson(const QByteArray &json, const Product &product)
 QByteArray Sample::toJson(const QVector<Sample> &samples, const Product &product)
 {
     QJsonArray array;
+    const auto schema = product.schema();
     for (const auto &s : samples) {
         QJsonObject obj;
         obj[QLatin1String("timestamp")] = s.timestamp().toString(Qt::ISODate);
-        foreach (const auto &entry, product.schema()) {
+        for (const auto &entry : schema) {
             switch (entry.dataType()) {
                 case SchemaEntry::Scalar:
                 {
                     QJsonObject subObj;
                     const auto entryData = obj.value(entry.name()).toObject();
-                    foreach (const auto &elem, entry.elements()) {
+                    const auto elements = entry.elements();
+                    for (const auto &elem : elements) {
                         const auto it = s.d->data.constFind(entry.name() + QLatin1Char('.') + elem.name());
                         if (it == s.d->data.constEnd())
                             continue;

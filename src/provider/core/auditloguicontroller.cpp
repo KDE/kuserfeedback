@@ -65,7 +65,8 @@ void AuditLogEntryModel::reload()
     beginResetModel();
     m_entries.clear();
 
-    foreach (auto e, QDir(m_path).entryList(QDir::Files | QDir::Readable)) {
+    const auto entries = QDir(m_path).entryList(QDir::Files | QDir::Readable);
+    for (auto e : entries) {
         if (!e.endsWith(QLatin1String(".log")))
             continue;
         e.chop(4);
@@ -203,7 +204,8 @@ QString AuditLogUiController::logEntry(const QDateTime &dt) const
 void AuditLogUiController::clear()
 {
     QDir dir(d->path);
-    foreach (auto e, dir.entryList(QDir::Files | QDir::Readable)) {
+    const auto entries = dir.entryList(QDir::Files | QDir::Readable);
+    for (auto e : entries) {
         if (!e.endsWith(QLatin1String(".log")))
             continue;
         dir.remove(e);

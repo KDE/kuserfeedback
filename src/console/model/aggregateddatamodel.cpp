@@ -32,7 +32,7 @@ void AggregatedDataModel::clear()
     beginResetModel();
     m_columnMapping.clear();
     m_columnOffset.clear();
-    foreach (auto model, m_models)
+    for (auto model : std::as_const(m_models))
         disconnect(model, &QAbstractItemModel::modelReset, this, &AggregatedDataModel::recreateColumnMapping);
     m_models.clear();
     m_prefixes.clear();

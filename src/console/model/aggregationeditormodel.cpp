@@ -61,7 +61,8 @@ QVariant AggregationEditorModel::data(const QModelIndex& index, int role) const
                     return tr("<none>");
                 QStringList l;
                 l.reserve(aggr.elements().size());
-                foreach (const auto &elem, aggr.elements())
+                const auto elements = aggr.elements();
+                for (const auto &elem : elements)
                     l.push_back(elem.displayString());
                 return l.join(QStringLiteral(", "));
             }

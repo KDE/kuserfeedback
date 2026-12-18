@@ -131,7 +131,8 @@ QVariant SelectionRatioSource::data()
 void SelectionRatioSource::loadImpl(QSettings *settings)
 {
     Q_D(SelectionRatioSource);
-    foreach (const auto &value, settings->childKeys()) {
+    const auto childKeys = settings->childKeys();
+    for (const auto & value : childKeys) {
         const auto amount = std::max(settings->value(value, 0).toInt(), 0);
         d->baseRatioSet.insert(value, amount);
         if (!d->ratioSet.contains(value))

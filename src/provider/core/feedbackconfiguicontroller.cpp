@@ -65,8 +65,10 @@ void FeedbackConfigUiController::setFeedbackProvider(Provider* provider)
     QSet<Provider::TelemetryMode> supportedModes;
     supportedModes.reserve(d->telemetryModeMap.size());
     supportedModes.insert(Provider::NoTelemetry);
-    foreach (const auto &src, provider->dataSources())
+    const auto dataSources = provider->dataSources();
+    for (const auto &src : dataSources) {
         supportedModes.insert(src->telemetryMode());
+    }
     for (auto it = d->telemetryModeMap.begin(); it != d->telemetryModeMap.end();) {
         if (!supportedModes.contains(*it))
             it = d->telemetryModeMap.erase(it);

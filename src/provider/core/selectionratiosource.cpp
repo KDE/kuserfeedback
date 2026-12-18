@@ -81,7 +81,7 @@ SelectionRatioSource::SelectionRatioSource(QItemSelectionModel* selectionModel, 
     d->model = selectionModel;
     Q_ASSERT(selectionModel);
 
-    d->monitorConnection = QObject::connect(selectionModel, &QItemSelectionModel::selectionChanged, [this]() {
+    d->monitorConnection = QObject::connect(selectionModel, &QItemSelectionModel::selectionChanged, selectionModel, [this]() {
         Q_D(SelectionRatioSource);
         d->selectionChanged();
     });

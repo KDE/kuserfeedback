@@ -27,49 +27,49 @@ msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "&Chart Mode"
 msgstr "Modalità grafi&co"
 
-#: analytics/analyticsview.cpp:126
+#: analytics/analyticsview.cpp:127
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Copy"
 msgstr "Copia"
 
-#: analytics/analyticsview.cpp:258
+#: analytics/analyticsview.cpp:260
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Data"
 msgstr "Esporta dati"
 
-#: analytics/analyticsview.cpp:264
+#: analytics/analyticsview.cpp:266
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Failed"
 msgstr "Esportazione non riuscita"
 
-#: analytics/analyticsview.cpp:264 analytics/analyticsview.cpp:281
+#: analytics/analyticsview.cpp:266 analytics/analyticsview.cpp:283
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Could not open file: %1"
 msgstr "Impossibile aprire il file: %1"
 
-#: analytics/analyticsview.cpp:270
+#: analytics/analyticsview.cpp:272
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples of %1 exported to %2."
 msgstr "Campioni di dati di %1 esportato in %2."
 
-#: analytics/analyticsview.cpp:275
+#: analytics/analyticsview.cpp:277
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Data"
 msgstr "Importa dati"
 
-#: analytics/analyticsview.cpp:281 analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:283 analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Failed"
 msgstr "Importazione non riuscita"
 
-#: analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Selected file contains no valid data."
 msgstr "Il file selezionato non contiene dati validi."
 
-#: analytics/analyticsview.cpp:293
+#: analytics/analyticsview.cpp:295
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples imported."
 msgstr "Campioni di dati importati."
@@ -667,17 +667,17 @@ msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "<none>"
 msgstr "<nessuno>"
 
-#: model/aggregationeditormodel.cpp:90
+#: model/aggregationeditormodel.cpp:91
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Name"
 msgstr "Nome"
 
-#: model/aggregationeditormodel.cpp:91
+#: model/aggregationeditormodel.cpp:92
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Type"
 msgstr "Tipo"
 
-#: model/aggregationeditormodel.cpp:92
+#: model/aggregationeditormodel.cpp:93
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Element"
 msgstr "Elemento"

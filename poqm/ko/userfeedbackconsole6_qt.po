@@ -27,49 +27,49 @@ msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "&Chart Mode"
 msgstr "차트 모드(&C)"
 
-#: analytics/analyticsview.cpp:126
+#: analytics/analyticsview.cpp:127
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Copy"
 msgstr "복사"
 
-#: analytics/analyticsview.cpp:258
+#: analytics/analyticsview.cpp:260
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Data"
 msgstr "데이터 내보내기"
 
-#: analytics/analyticsview.cpp:264
+#: analytics/analyticsview.cpp:266
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Failed"
 msgstr "내보내기 실패"
 
-#: analytics/analyticsview.cpp:264 analytics/analyticsview.cpp:281
+#: analytics/analyticsview.cpp:266 analytics/analyticsview.cpp:283
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Could not open file: %1"
 msgstr "파일을 열 수 없음: %1"
 
-#: analytics/analyticsview.cpp:270
+#: analytics/analyticsview.cpp:272
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples of %1 exported to %2."
 msgstr "%1의 데이터 샘플을 %2(으)로 내보냈습니다."
 
-#: analytics/analyticsview.cpp:275
+#: analytics/analyticsview.cpp:277
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Data"
 msgstr "데이터 가져오기"
 
-#: analytics/analyticsview.cpp:281 analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:283 analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Failed"
 msgstr "가져오기 실패"
 
-#: analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Selected file contains no valid data."
 msgstr "선택한 파일에 유효한 데이터가 없습니다."
 
-#: analytics/analyticsview.cpp:293
+#: analytics/analyticsview.cpp:295
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples imported."
 msgstr "데이터 샘플을 가져왔습니다."
@@ -665,17 +665,17 @@ msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "<none>"
 msgstr "<없음>"
 
-#: model/aggregationeditormodel.cpp:90
+#: model/aggregationeditormodel.cpp:91
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Name"
 msgstr "이름"
 
-#: model/aggregationeditormodel.cpp:91
+#: model/aggregationeditormodel.cpp:92
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Type"
 msgstr "형식"
 
-#: model/aggregationeditormodel.cpp:92
+#: model/aggregationeditormodel.cpp:93
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Element"
 msgstr "요소"

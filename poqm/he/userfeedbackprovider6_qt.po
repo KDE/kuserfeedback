@@ -24,45 +24,45 @@ msgctxt "KUserFeedback::ApplicationVersionSource|"
 msgid "Application version"
 msgstr "גרסת היישום"
 
-#: core/auditloguicontroller.cpp:140
+#: core/auditloguicontroller.cpp:141
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic System Information"
 msgstr "פרטי מערכת בסיסיים"
 
-#: core/auditloguicontroller.cpp:142
+#: core/auditloguicontroller.cpp:143
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic Usage Statistics"
 msgstr "פרטי שימוש בסיסיים"
 
-#: core/auditloguicontroller.cpp:144
+#: core/auditloguicontroller.cpp:145
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed System Information"
 msgstr "פרטי מערכת מפורטים"
 
-#: core/auditloguicontroller.cpp:146
+#: core/auditloguicontroller.cpp:147
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed Usage Statistics"
 msgstr "סטטיסטיקת שימוש מפורטת"
 
-#: core/auditloguicontroller.cpp:156
+#: core/auditloguicontroller.cpp:157
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Unable to open file %1: %2."
 msgstr "לא ניתן לפתוח את הקובץ %1: %2."
 
-#: core/auditloguicontroller.cpp:196
+#: core/auditloguicontroller.cpp:197
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Category: <i>%1</i><br/>"
 msgstr "קטגוריה: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:197
+#: core/auditloguicontroller.cpp:198
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Key: <i>%1</i><br/>"
 msgstr "מפתח: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:198
+#: core/auditloguicontroller.cpp:199
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Submitted data: <tt>%1</tt><br/><br/>"
@@ -88,45 +88,45 @@ msgctxt "KUserFeedback::CpuInfoSource|"
 msgid "CPU information"
 msgstr "פרטי מעבד"
 
-#: core/feedbackconfiguicontroller.cpp:119
+#: core/feedbackconfiguicontroller.cpp:121
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Disabled"
 msgstr "מושבת"
 
-#: core/feedbackconfiguicontroller.cpp:121
+#: core/feedbackconfiguicontroller.cpp:123
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information"
 msgstr "פרטי מערכת בסיסיים"
 
-#: core/feedbackconfiguicontroller.cpp:123
+#: core/feedbackconfiguicontroller.cpp:125
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information and usage statistics"
 msgstr "פרטי מערכת וסטטיסטיקת שימוש בסיסיים"
 
-#: core/feedbackconfiguicontroller.cpp:125
+#: core/feedbackconfiguicontroller.cpp:127
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and basic usage statistics"
 msgstr "פרטי מערכת מפורטים וסטטיסטיקת שימוש בסיסית"
 
-#: core/feedbackconfiguicontroller.cpp:127
+#: core/feedbackconfiguicontroller.cpp:129
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and usage statistics"
 msgstr "פרטי מערכת וסטטיסטיקת שימוש מפורטים"
 
-#: core/feedbackconfiguicontroller.cpp:139
-#: core/feedbackconfiguicontroller.cpp:162
+#: core/feedbackconfiguicontroller.cpp:141
+#: core/feedbackconfiguicontroller.cpp:164
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't share anything"
 msgstr "לא לשתף כלום"
 
-#: core/feedbackconfiguicontroller.cpp:143
+#: core/feedbackconfiguicontroller.cpp:145
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information such as the version of the application and "
 "the operating system"
 msgstr "שיתוף פרטי המערכת הבסיסיים כגון גרסה היישום ומערכת ההפעלה"
 
-#: core/feedbackconfiguicontroller.cpp:147
+#: core/feedbackconfiguicontroller.cpp:149
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information and basic statistics on how often you use the "
@@ -134,7 +134,7 @@ msgid ""
 msgstr ""
 "שיתוף פרטים בסיסיים על המערכת וסטטיסטיקה בסיסית על תדירות השימוש שלך ביישום"
 
-#: core/feedbackconfiguicontroller.cpp:151
+#: core/feedbackconfiguicontroller.cpp:153
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic statistics on how often you use the application, as well as more "
@@ -142,7 +142,7 @@ msgid ""
 msgstr ""
 "שיתוף פרטים על תדירות השימוש שלך ביישום, לרבות מידע מפורט יותר על המערכת שלך"
 
-#: core/feedbackconfiguicontroller.cpp:155
+#: core/feedbackconfiguicontroller.cpp:157
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share detailed system information and statistics on how often individual "
@@ -150,7 +150,7 @@ msgid ""
 msgstr ""
 "שיתוף מידע וססטיסטיקה מפורטים על תדירות השימוש ביכולות נקודתיות ביישום."
 
-#: core/feedbackconfiguicontroller.cpp:166
+#: core/feedbackconfiguicontroller.cpp:168
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -158,7 +158,7 @@ msgid ""
 "operating system"
 msgstr "שיתוף פרטי המערכת הבסיסיים כגון גרסת %1 ומערכת ההפעלה"
 
-#: core/feedbackconfiguicontroller.cpp:170
+#: core/feedbackconfiguicontroller.cpp:172
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -166,7 +166,7 @@ msgid ""
 msgstr ""
 "שיתוף פרטים בסיסיים על המערכת וסטטיסטיקה בסיסית על תדירות השימוש שלך ב־%1"
 
-#: core/feedbackconfiguicontroller.cpp:174
+#: core/feedbackconfiguicontroller.cpp:176
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -175,7 +175,7 @@ msgid ""
 msgstr ""
 "שיתוף פרטים על תדירות השימוש שלך ב־%1, לרבות מידע מפורט יותר על המערכת שלך"
 
-#: core/feedbackconfiguicontroller.cpp:178
+#: core/feedbackconfiguicontroller.cpp:180
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -183,37 +183,37 @@ msgid ""
 "features of %1 are used."
 msgstr "שיתוף מידע וססטיסטיקה מפורטים על תדירות השימוש ביכולות נקודתיות ב־%1."
 
-#: core/feedbackconfiguicontroller.cpp:231
+#: core/feedbackconfiguicontroller.cpp:233
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys"
 msgstr "לא להשתתף בסקרי שימושיות"
 
-#: core/feedbackconfiguicontroller.cpp:235
+#: core/feedbackconfiguicontroller.cpp:237
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application not more than four times a year"
 msgstr "השתתפות בסקרים על היישום אך לא יותר מארבע פעמים בשנה"
 
-#: core/feedbackconfiguicontroller.cpp:239
+#: core/feedbackconfiguicontroller.cpp:241
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application whenever one is available (they "
 "can be deferred or skipped)"
 msgstr "השתתפות בסקרים על היישום כשיש כאלה (אפשר גם לדחות או לדלג עליהם)"
 
-#: core/feedbackconfiguicontroller.cpp:246
+#: core/feedbackconfiguicontroller.cpp:248
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys about %1"
 msgstr "לא להשתתף בסקרי שימושיות על %1"
 
-#: core/feedbackconfiguicontroller.cpp:250
+#: core/feedbackconfiguicontroller.cpp:252
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Participate in surveys about %1 not more than four times a year"
 msgstr "השתתפות בסקרים על %1 אך לא יותר מארבע פעמים בשנה"
 
-#: core/feedbackconfiguicontroller.cpp:254
+#: core/feedbackconfiguicontroller.cpp:256
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""

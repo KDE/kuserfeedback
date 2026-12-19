@@ -30,45 +30,45 @@ msgctxt "KUserFeedback::ApplicationVersionSource|"
 msgid "Application version"
 msgstr "Versió de l'aplicació"
 
-#: core/auditloguicontroller.cpp:140
+#: core/auditloguicontroller.cpp:141
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic System Information"
 msgstr "Informació bàsica del sistema"
 
-#: core/auditloguicontroller.cpp:142
+#: core/auditloguicontroller.cpp:143
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic Usage Statistics"
 msgstr "Estadístiques d'ús bàsiques"
 
-#: core/auditloguicontroller.cpp:144
+#: core/auditloguicontroller.cpp:145
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed System Information"
 msgstr "Informació detallada del sistema"
 
-#: core/auditloguicontroller.cpp:146
+#: core/auditloguicontroller.cpp:147
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed Usage Statistics"
 msgstr "Estadístiques d'ús en detall"
 
-#: core/auditloguicontroller.cpp:156
+#: core/auditloguicontroller.cpp:157
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Unable to open file %1: %2."
 msgstr "No s'ha pogut obrir el fitxer %1: %2."
 
-#: core/auditloguicontroller.cpp:196
+#: core/auditloguicontroller.cpp:197
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Category: <i>%1</i><br/>"
 msgstr "Categoria: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:197
+#: core/auditloguicontroller.cpp:198
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Key: <i>%1</i><br/>"
 msgstr "Clau: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:198
+#: core/auditloguicontroller.cpp:199
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Submitted data: <tt>%1</tt><br/><br/>"
@@ -94,38 +94,38 @@ msgctxt "KUserFeedback::CpuInfoSource|"
 msgid "CPU information"
 msgstr "Informació de la CPU"
 
-#: core/feedbackconfiguicontroller.cpp:119
+#: core/feedbackconfiguicontroller.cpp:121
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Disabled"
 msgstr "Desactivat"
 
-#: core/feedbackconfiguicontroller.cpp:121
+#: core/feedbackconfiguicontroller.cpp:123
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information"
 msgstr "Informació bàsica del sistema"
 
-#: core/feedbackconfiguicontroller.cpp:123
+#: core/feedbackconfiguicontroller.cpp:125
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information and usage statistics"
 msgstr "Informació bàsica del sistema i estadístiques d'ús"
 
-#: core/feedbackconfiguicontroller.cpp:125
+#: core/feedbackconfiguicontroller.cpp:127
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and basic usage statistics"
 msgstr "Informació detallada del sistema i estadístiques bàsiques d'ús"
 
-#: core/feedbackconfiguicontroller.cpp:127
+#: core/feedbackconfiguicontroller.cpp:129
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and usage statistics"
 msgstr "Informació detallada del sistema i estadístiques d'ús"
 
-#: core/feedbackconfiguicontroller.cpp:139
-#: core/feedbackconfiguicontroller.cpp:162
+#: core/feedbackconfiguicontroller.cpp:141
+#: core/feedbackconfiguicontroller.cpp:164
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't share anything"
 msgstr "No comparteixis res"
 
-#: core/feedbackconfiguicontroller.cpp:143
+#: core/feedbackconfiguicontroller.cpp:145
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information such as the version of the application and "
@@ -134,7 +134,7 @@ msgstr ""
 "Es comparteix informació bàsica del sistema, com la versió de l'aplicació i "
 "el sistema operatiu"
 
-#: core/feedbackconfiguicontroller.cpp:147
+#: core/feedbackconfiguicontroller.cpp:149
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information and basic statistics on how often you use the "
@@ -143,7 +143,7 @@ msgstr ""
 "Es comparteix informació bàsica del sistema i estadístiques bàsiques de "
 "freqüència d'ús de l'aplicació"
 
-#: core/feedbackconfiguicontroller.cpp:151
+#: core/feedbackconfiguicontroller.cpp:153
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic statistics on how often you use the application, as well as more "
@@ -152,7 +152,7 @@ msgstr ""
 "Es comparteixen estadístiques bàsiques de freqüència d'ús de l'aplicació, "
 "així com informació detallada sobre el sistema"
 
-#: core/feedbackconfiguicontroller.cpp:155
+#: core/feedbackconfiguicontroller.cpp:157
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share detailed system information and statistics on how often individual "
@@ -161,7 +161,7 @@ msgstr ""
 "Es comparteix informació detallada del sistema i estadístiques de freqüència "
 "d'ús de funcionalitats individuals de l'aplicació."
 
-#: core/feedbackconfiguicontroller.cpp:166
+#: core/feedbackconfiguicontroller.cpp:168
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -171,7 +171,7 @@ msgstr ""
 "Es comparteix informació bàsica del sistema, com la versió del %1 i el "
 "sistema operatiu"
 
-#: core/feedbackconfiguicontroller.cpp:170
+#: core/feedbackconfiguicontroller.cpp:172
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -180,7 +180,7 @@ msgstr ""
 "Es comparteix informació bàsica del sistema i estadístiques bàsiques de "
 "freqüència d'ús del %1"
 
-#: core/feedbackconfiguicontroller.cpp:174
+#: core/feedbackconfiguicontroller.cpp:176
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -190,7 +190,7 @@ msgstr ""
 "Es comparteixen estadístiques bàsiques de freqüència d'ús del %1, així com "
 "informació més detallada sobre el sistema"
 
-#: core/feedbackconfiguicontroller.cpp:178
+#: core/feedbackconfiguicontroller.cpp:180
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -200,19 +200,19 @@ msgstr ""
 "Es comparteix informació detallada del sistema i estadístiques de freqüència "
 "d'ús de funcionalitats individuals emprades del %1."
 
-#: core/feedbackconfiguicontroller.cpp:231
+#: core/feedbackconfiguicontroller.cpp:233
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys"
 msgstr "No participo en les enquestes d'usabilitat"
 
-#: core/feedbackconfiguicontroller.cpp:235
+#: core/feedbackconfiguicontroller.cpp:237
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application not more than four times a year"
 msgstr ""
 "Participaré en enquestes quant a l'aplicació no més de quatre vegades l'any"
 
-#: core/feedbackconfiguicontroller.cpp:239
+#: core/feedbackconfiguicontroller.cpp:241
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application whenever one is available (they "
@@ -221,20 +221,20 @@ msgstr ""
 "Participaré en enquestes quant a l'aplicació sempre que n'hi hagi una "
 "disponible (es poden posposar o ometre)"
 
-#: core/feedbackconfiguicontroller.cpp:246
+#: core/feedbackconfiguicontroller.cpp:248
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys about %1"
 msgstr "No participo en les enquestes d'usabilitat sobre %1"
 
-#: core/feedbackconfiguicontroller.cpp:250
+#: core/feedbackconfiguicontroller.cpp:252
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Participate in surveys about %1 not more than four times a year"
 msgstr ""
 "Participaré en enquestes web quant al %1 no més de quatre vegades l'any"
 
-#: core/feedbackconfiguicontroller.cpp:254
+#: core/feedbackconfiguicontroller.cpp:256
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""

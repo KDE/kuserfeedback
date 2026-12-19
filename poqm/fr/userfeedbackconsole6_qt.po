@@ -27,49 +27,49 @@ msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "&Chart Mode"
 msgstr "Mode du graphique"
 
-#: analytics/analyticsview.cpp:126
+#: analytics/analyticsview.cpp:127
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Copy"
 msgstr "Copier"
 
-#: analytics/analyticsview.cpp:258
+#: analytics/analyticsview.cpp:260
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Data"
 msgstr "Exporter des données"
 
-#: analytics/analyticsview.cpp:264
+#: analytics/analyticsview.cpp:266
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Failed"
 msgstr "L'exportation a échoué"
 
-#: analytics/analyticsview.cpp:264 analytics/analyticsview.cpp:281
+#: analytics/analyticsview.cpp:266 analytics/analyticsview.cpp:283
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Could not open file: %1"
 msgstr "Impossible d'ouvrir le fichier : « %1 »"
 
-#: analytics/analyticsview.cpp:270
+#: analytics/analyticsview.cpp:272
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples of %1 exported to %2."
 msgstr "Échantillons de données de %1 exportés vers %2."
 
-#: analytics/analyticsview.cpp:275
+#: analytics/analyticsview.cpp:277
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Data"
 msgstr "Importer des données"
 
-#: analytics/analyticsview.cpp:281 analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:283 analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Failed"
 msgstr "L'importation a échoué"
 
-#: analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Selected file contains no valid data."
 msgstr "Le fichier sélectionné ne contient aucune donnée valable."
 
-#: analytics/analyticsview.cpp:293
+#: analytics/analyticsview.cpp:295
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples imported."
 msgstr "Échantillons de données importés."
@@ -669,17 +669,17 @@ msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "<none>"
 msgstr "<rien>"
 
-#: model/aggregationeditormodel.cpp:90
+#: model/aggregationeditormodel.cpp:91
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Name"
 msgstr "Nom"
 
-#: model/aggregationeditormodel.cpp:91
+#: model/aggregationeditormodel.cpp:92
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Type"
 msgstr "Type"
 
-#: model/aggregationeditormodel.cpp:92
+#: model/aggregationeditormodel.cpp:93
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Element"
 msgstr "Élément"

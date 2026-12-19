@@ -25,49 +25,49 @@ msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "&Chart Mode"
 msgstr "&Diagrammas režīms"
 
-#: analytics/analyticsview.cpp:126
+#: analytics/analyticsview.cpp:127
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Copy"
 msgstr "Kopēt"
 
-#: analytics/analyticsview.cpp:258
+#: analytics/analyticsview.cpp:260
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Data"
 msgstr "Eksportēt datus"
 
-#: analytics/analyticsview.cpp:264
+#: analytics/analyticsview.cpp:266
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Export Failed"
 msgstr "Eksportēšana neizdevās"
 
-#: analytics/analyticsview.cpp:264 analytics/analyticsview.cpp:281
+#: analytics/analyticsview.cpp:266 analytics/analyticsview.cpp:283
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Could not open file: %1"
 msgstr "Neizdevās atvērt datni: %1"
 
-#: analytics/analyticsview.cpp:270
+#: analytics/analyticsview.cpp:272
 #, qt-format
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples of %1 exported to %2."
 msgstr "%1 datu paraugi ir eksportēti uz %2."
 
-#: analytics/analyticsview.cpp:275
+#: analytics/analyticsview.cpp:277
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Data"
 msgstr "Importēt datus"
 
-#: analytics/analyticsview.cpp:281 analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:283 analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Import Failed"
 msgstr "Imports neizdevās"
 
-#: analytics/analyticsview.cpp:286
+#: analytics/analyticsview.cpp:288
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Selected file contains no valid data."
 msgstr "Atlasītā datne nesatur derīgus datus."
 
-#: analytics/analyticsview.cpp:293
+#: analytics/analyticsview.cpp:295
 msgctxt "KUserFeedback::Console::AnalyticsView|"
 msgid "Data samples imported."
 msgstr "Datu paraugi ir importēti."
@@ -664,17 +664,17 @@ msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "<none>"
 msgstr "<nekas>"
 
-#: model/aggregationeditormodel.cpp:90
+#: model/aggregationeditormodel.cpp:91
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Name"
 msgstr "Nosaukums"
 
-#: model/aggregationeditormodel.cpp:91
+#: model/aggregationeditormodel.cpp:92
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Type"
 msgstr "Tips"
 
-#: model/aggregationeditormodel.cpp:92
+#: model/aggregationeditormodel.cpp:93
 msgctxt "KUserFeedback::Console::AggregationEditorModel|"
 msgid "Element"
 msgstr "Elements"

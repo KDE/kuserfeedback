@@ -23,45 +23,45 @@ msgctxt "KUserFeedback::ApplicationVersionSource|"
 msgid "Application version"
 msgstr "अनुप्रयोगसंस्करणम्"
 
-#: core/auditloguicontroller.cpp:140
+#: core/auditloguicontroller.cpp:141
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic System Information"
 msgstr "मूलभूत प्रणाली सूचना"
 
-#: core/auditloguicontroller.cpp:142
+#: core/auditloguicontroller.cpp:143
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Basic Usage Statistics"
 msgstr "मूलभूत उपयोग सांख्यिकी"
 
-#: core/auditloguicontroller.cpp:144
+#: core/auditloguicontroller.cpp:145
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed System Information"
 msgstr "विस्तृत प्रणाली सूचना"
 
-#: core/auditloguicontroller.cpp:146
+#: core/auditloguicontroller.cpp:147
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Detailed Usage Statistics"
 msgstr "विस्तृत उपयोग सांख्यिकी"
 
-#: core/auditloguicontroller.cpp:156
+#: core/auditloguicontroller.cpp:157
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Unable to open file %1: %2."
 msgstr "%1: %2 सञ्चिकां उद्घाटयितुं असमर्थः ।"
 
-#: core/auditloguicontroller.cpp:196
+#: core/auditloguicontroller.cpp:197
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Category: <i>%1</i><br/>"
 msgstr "श्रेणी: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:197
+#: core/auditloguicontroller.cpp:198
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Key: <i>%1</i><br/>"
 msgstr "कुञ्जी: <i>%1</i><br/>"
 
-#: core/auditloguicontroller.cpp:198
+#: core/auditloguicontroller.cpp:199
 #, qt-format
 msgctxt "KUserFeedback::AuditLogUiController|"
 msgid "Submitted data: <tt>%1</tt><br/><br/>"
@@ -87,45 +87,45 @@ msgctxt "KUserFeedback::CpuInfoSource|"
 msgid "CPU information"
 msgstr "CPU सूचना"
 
-#: core/feedbackconfiguicontroller.cpp:119
+#: core/feedbackconfiguicontroller.cpp:121
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Disabled"
 msgstr "अक्षमित"
 
-#: core/feedbackconfiguicontroller.cpp:121
+#: core/feedbackconfiguicontroller.cpp:123
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information"
 msgstr "मूलभूत प्रणाली सूचना"
 
-#: core/feedbackconfiguicontroller.cpp:123
+#: core/feedbackconfiguicontroller.cpp:125
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Basic system information and usage statistics"
 msgstr "मूलभूतप्रणालीसूचना तथा उपयोगसांख्यिकीयम्"
 
-#: core/feedbackconfiguicontroller.cpp:125
+#: core/feedbackconfiguicontroller.cpp:127
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and basic usage statistics"
 msgstr "विस्तृतप्रणालीसूचना तथा मूलभूतप्रयोगसांख्यिकी"
 
-#: core/feedbackconfiguicontroller.cpp:127
+#: core/feedbackconfiguicontroller.cpp:129
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Detailed system information and usage statistics"
 msgstr "विस्तृत प्रणाली सूचना तथा उपयोगसांख्यिकीय"
 
-#: core/feedbackconfiguicontroller.cpp:139
-#: core/feedbackconfiguicontroller.cpp:162
+#: core/feedbackconfiguicontroller.cpp:141
+#: core/feedbackconfiguicontroller.cpp:164
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't share anything"
 msgstr "किमपि न साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:143
+#: core/feedbackconfiguicontroller.cpp:145
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information such as the version of the application and "
 "the operating system"
 msgstr "अनुप्रयोगस्य संस्करणं प्रचालनतन्त्रं च इत्यादीनां मूलभूतप्रणालीसूचनाः साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:147
+#: core/feedbackconfiguicontroller.cpp:149
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic system information and basic statistics on how often you use the "
@@ -134,7 +134,7 @@ msgstr ""
 "भवन्तः कियत्वारं अनुप्रयोगस्य उपयोगं कुर्वन्ति इति विषये मूलभूतप्रणालीसूचनाः "
 "मूलभूतसांख्यिकीयानि च साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:151
+#: core/feedbackconfiguicontroller.cpp:153
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share basic statistics on how often you use the application, as well as more "
@@ -143,7 +143,7 @@ msgstr ""
 "भवन्तः कियत्वारं अनुप्रयोगस्य उपयोगं कुर्वन्ति इति मूलभूतं आँकडानि साझां कुर्वन्तु, तथैव स्वस्य "
 "प्रणाल्याः विषये अधिकविस्तृतसूचनाः अपि साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:155
+#: core/feedbackconfiguicontroller.cpp:157
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Share detailed system information and statistics on how often individual "
@@ -152,7 +152,7 @@ msgstr ""
 "अनुप्रयोगस्य व्यक्तिगतविशेषतानां कियत्वारं उपयोगः भवति इति विस्तृतप्रणालीसूचनाः आँकडाश्च "
 "साझां कुर्वन्तु ।"
 
-#: core/feedbackconfiguicontroller.cpp:166
+#: core/feedbackconfiguicontroller.cpp:168
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -160,7 +160,7 @@ msgid ""
 "operating system"
 msgstr "%1 इत्यस्य संस्करणं तथा च प्रचालनतन्त्रम् इत्यादीनां मूलभूतप्रणालीसूचनाः साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:170
+#: core/feedbackconfiguicontroller.cpp:172
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -169,7 +169,7 @@ msgstr ""
 "%1 इत्यस्य उपयोगं कियत्वारं करोति इति विषये मूलभूतप्रणालीसूचनाः मूलभूतसांख्यिकी च साझां "
 "कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:174
+#: core/feedbackconfiguicontroller.cpp:176
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -179,7 +179,7 @@ msgstr ""
 "%1 इत्यस्य उपयोगं कियत्वारं करोति इति मूलभूतं आँकडानि साझां कुर्वन्तु, तथैव स्वस्य प्रणाल्याः "
 "विषये अधिकविस्तृतसूचनाः अपि साझां कुर्वन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:178
+#: core/feedbackconfiguicontroller.cpp:180
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
@@ -189,18 +189,18 @@ msgstr ""
 "%1 इत्यस्य व्यक्तिगतविशेषतानां कियत्वारं उपयोगः भवति इति विस्तृतप्रणालीसूचनाः आँकडाश्च "
 "साझां कुर्वन्तु ।"
 
-#: core/feedbackconfiguicontroller.cpp:231
+#: core/feedbackconfiguicontroller.cpp:233
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys"
 msgstr "उपयोगिता सर्वेक्षणेषु भागं न गृह्णन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:235
+#: core/feedbackconfiguicontroller.cpp:237
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application not more than four times a year"
 msgstr "वर्षे चतुर्वारं न अधिकं आवेदनस्य विषये सर्वेक्षणेषु भागं गृह्णन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:239
+#: core/feedbackconfiguicontroller.cpp:241
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application whenever one is available (they "
@@ -209,19 +209,19 @@ msgstr ""
 "यदा यदा अनुप्रयोगः उपलब्धः भवति तदा तदा आवेदनस्य विषये सर्वेक्षणेषु भागं गृह्णन्तु (ते स्थगितुं "
 "वा त्यक्तुं वा शक्यन्ते)"
 
-#: core/feedbackconfiguicontroller.cpp:246
+#: core/feedbackconfiguicontroller.cpp:248
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Don't participate in usability surveys about %1"
 msgstr "%1 विषये उपयोगिता सर्वेक्षणेषु भागं न गृहाण"
 
-#: core/feedbackconfiguicontroller.cpp:250
+#: core/feedbackconfiguicontroller.cpp:252
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid "Participate in surveys about %1 not more than four times a year"
 msgstr "वर्षे चतुर्वारं न अधिकं %1 विषये सर्वेक्षणेषु भागं गृह्णन्तु"
 
-#: core/feedbackconfiguicontroller.cpp:254
+#: core/feedbackconfiguicontroller.cpp:256
 #, qt-format
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""

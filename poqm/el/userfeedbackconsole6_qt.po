@@ -1,0 +1,1041 @@
+# SPDX-FileCopyrightText: 2026 Λευτέρης Τ. <tripoleft@protonmail.com>
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kuserfeedback\n"
+"PO-Revision-Date: 2026-12-23 23:41+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#: analytics/analyticsview.cpp:77
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Time Interval"
+msgstr "&Χρονικό διάστημα"
+
+#: analytics/analyticsview.cpp:88
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Chart Mode"
+msgstr "&Λειτουργία γραφήματος"
+
+#: analytics/analyticsview.cpp:127
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+#: analytics/analyticsview.cpp:260
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export Data"
+msgstr "Εξαγωγή δεδομένων"
+
+#: analytics/analyticsview.cpp:266
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export Failed"
+msgstr "Η εξαγωγή απέτυχε"
+
+#: analytics/analyticsview.cpp:266 analytics/analyticsview.cpp:283
+#, qt-format
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Could not open file: %1"
+msgstr "Αδυναμία ανοίγματος αρχείου: %1"
+
+#: analytics/analyticsview.cpp:272
+#, qt-format
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Data samples of %1 exported to %2."
+msgstr "Δείγματα δεδομένων του %1 εξήχθησαν στο %2."
+
+#: analytics/analyticsview.cpp:277
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import Data"
+msgstr "Εισαγωγή δεδομένων"
+
+#: analytics/analyticsview.cpp:283 analytics/analyticsview.cpp:288
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import Failed"
+msgstr "Η εισαγωγή απέτυχε"
+
+#: analytics/analyticsview.cpp:288
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Selected file contains no valid data."
+msgstr "Το επιλεγμένο αρχείο δεν περιέχει έγκυρα δεδομένα."
+
+#: analytics/analyticsview.cpp:295
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Data samples imported."
+msgstr "Έγινε εισαγωγή δειγμάτων δεδομένων."
+
+#: analytics/analyticsview.ui:33
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Charts"
+msgstr "Γραφήματα"
+
+#: analytics/analyticsview.ui:41
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Aggregation:"
+msgstr "&Συγκέντρωση:"
+
+#: analytics/analyticsview.ui:108
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregated Data"
+msgstr "Συγκεντρωμένα δεδομένα"
+
+#: analytics/analyticsview.ui:118
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Raw Data"
+msgstr "Ακατέργαστα δεδομένα"
+
+#: analytics/analyticsview.ui:138
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Year"
+msgstr "&Έτος"
+
+#: analytics/analyticsview.ui:141
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by year."
+msgstr "Συγκέντρωση δεδομένων ανά έτος."
+
+#: analytics/analyticsview.ui:149
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Month"
+msgstr "&Μήνας"
+
+#: analytics/analyticsview.ui:152
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by month."
+msgstr "Συγκέντρωση δεδομένων ανά μήνα."
+
+#: analytics/analyticsview.ui:160
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Week"
+msgstr "Ε&βδομάδα"
+
+#: analytics/analyticsview.ui:163
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by week."
+msgstr "Συγκέντρωση δεδομένων ανά εβδομάδα."
+
+#: analytics/analyticsview.ui:171
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Day"
+msgstr "&Ημέρα"
+
+#: analytics/analyticsview.ui:174
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Aggregate data by day."
+msgstr "Συγκέντρωση δεδομένων ανά μέρα."
+
+#: analytics/analyticsview.ui:182
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Export Data..."
+msgstr "Ε&ξαγωγή δεδομένων..."
+
+#: analytics/analyticsview.ui:185
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export all recorded data."
+msgstr "Εξαγωγή όλων των καταγεγραμμένων δεδομένων."
+
+#: analytics/analyticsview.ui:193
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Import Data..."
+msgstr "&Εισαγωγή δεδομένων..."
+
+#: analytics/analyticsview.ui:196
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Import data samples."
+msgstr "Εισαγωγή δειγμάτων δεδομένων."
+
+#: analytics/analyticsview.ui:204
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Reload Data"
+msgstr "Επανα&φόρτωση δεδομένων"
+
+#: analytics/analyticsview.ui:207
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Refresh data from the server."
+msgstr "Ανανέωση δεδομένων από τον εξυπηρετητή."
+
+#: analytics/analyticsview.ui:218
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Timeline Chart"
+msgstr "Γράφημα &χρονικής εξέλιξης"
+
+#: analytics/analyticsview.ui:221
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Show development over time."
+msgstr "Εμφάνιση της εξέλιξης με την πάροδο του χρόνου."
+
+#: analytics/analyticsview.ui:232
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "&Singular Chart"
+msgstr "Γράφημα &ενός διαστήματος"
+
+#: analytics/analyticsview.ui:235
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Show chart for a single time interval."
+msgstr "Εμφάνιση γραφήματος για ένα μόνο χρονικό διάστημα."
+
+#: analytics/analyticsview.ui:243
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export &Chart..."
+msgstr "Εξαγωγή &γραφήματος..."
+
+#: analytics/analyticsview.ui:246
+msgctxt "KUserFeedback::Console::AnalyticsView|"
+msgid "Export the current chart as image, SVG or PDF."
+msgstr "Εξαγωγή του τρέχοντος γραφήματος ως εικόνας ή αρχείου SVG ή PDF."
+
+#: analytics/chartexportdialog.cpp:50
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Export Chart"
+msgstr "Εξαγωγή γραφήματος"
+
+#: analytics/chartexportdialog.ui:14
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Dialog"
+msgstr "Παράθυρο διαλόγου"
+
+#: analytics/chartexportdialog.ui:22
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "F&ile name:"
+msgstr "Όνομα &αρχείου:"
+
+#: analytics/chartexportdialog.ui:35
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "..."
+msgstr "..."
+
+#: analytics/chartexportdialog.ui:44
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "I&mage"
+msgstr "&Εικόνα"
+
+#: analytics/chartexportdialog.ui:56
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "W&idth:"
+msgstr "&Πλάτος:"
+
+#: analytics/chartexportdialog.ui:66 analytics/chartexportdialog.ui:92
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "px"
+msgstr "px"
+
+#: analytics/chartexportdialog.ui:82
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "Height:"
+msgstr "Ύψος:"
+
+#: analytics/chartexportdialog.ui:110
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "SV&G"
+msgstr "SV&G"
+
+#: analytics/chartexportdialog.ui:117
+msgctxt "KUserFeedback::Console::ChartExportDialog|"
+msgid "P&DF"
+msgstr "P&DF"
+
+#: analytics/totalaggregator.cpp:34
+msgctxt "KUserFeedback::Console::TotalAggregator|"
+msgid "Samples"
+msgstr "Δείγματα"
+
+#: connectdialog.cpp:25
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Connect"
+msgstr "Σύνδεση"
+
+#: connectdialog.ui:14
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Connect To Analytics Server"
+msgstr "Σύνδεση με τον εξυπηρετητή αναλυτικών στοιχείων"
+
+#: connectdialog.ui:22
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Server &name:"
+msgstr "Όνομα &εξυπηρετητή:"
+
+#: connectdialog.ui:32
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "&User name:"
+msgstr "&Όνομα χρήστη:"
+
+#: connectdialog.ui:45
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "P&assword:"
+msgstr "Κ&ωδικός πρόσβασης:"
+
+#: connectdialog.ui:78
+msgctxt "KUserFeedback::Console::ConnectDialog|"
+msgid "Server UR&L:"
+msgstr "&URL εξυπηρετητή:"
+
+#: jobs/handshakejob.cpp:26
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Connected to %1."
+msgstr "Συνδέθηκε με %1."
+
+#: jobs/handshakejob.cpp:55
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Incompatible protocol: %1."
+msgstr "Μη συμβατό πρωτόκολλο: %1."
+
+#: jobs/handshakejob.cpp:62
+#, qt-format
+msgctxt "KUserFeedback::Console::HandshakeJob|"
+msgid "Updated database schema from version %1 to %2."
+msgstr ""
+"Το σχήμα της βάσης δεδομένων ενημερώθηκε από την έκδοση %1 στην έκδοση %2."
+
+#: jobs/productexportjob.cpp:36
+msgctxt "KUserFeedback::Console::ProductExportJob|"
+msgid "Product not found."
+msgstr "Το προϊόν δεν βρέθηκε."
+
+#: jobs/productexportjob.cpp:63 jobs/productexportjob.cpp:83
+#: jobs/productexportjob.cpp:103
+#, qt-format
+msgctxt "KUserFeedback::Console::ProductExportJob|"
+msgid "Could not open file: %1"
+msgstr "Αδυναμία ανοίγματος αρχείου: %1"
+
+#: jobs/productimportjob.cpp:37
+#, qt-format
+msgctxt "KUserFeedback::Console::ProductImportJob|"
+msgid "Unable to open file: %1"
+msgstr "Αδυναμία ανοίγματος του αρχείου: %1"
+
+#: jobs/productimportjob.cpp:43
+msgctxt "KUserFeedback::Console::ProductImportJob|"
+msgid "Invalid product schema file."
+msgstr "Μη έγκυρο αρχείο σχήματος προϊόντος."
+
+#: jobs/securityscanjob.cpp:54
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "No issues found."
+msgstr "Δεν βρέθηκαν ζητήματα."
+
+#: jobs/securityscanjob.cpp:75
+#, qt-format
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "Access to %1 is not protected!"
+msgstr "Η πρόσβαση στο %1 δεν προστατεύεται!"
+
+#: jobs/securityscanjob.cpp:78
+#, qt-format
+msgctxt "KUserFeedback::Console::SecurityScanJob|"
+msgid "Access to %1 is protected (%2)."
+msgstr "Η πρόσβαση στο %1 προστατεύεται (%2)."
+
+#: mainwindow.cpp:80 mainwindow.cpp:142
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Unsaved Schema Changes"
+msgstr "Μη αποθηκευμένες αλλαγές στο σχήμα"
+
+#: mainwindow.cpp:81
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"You have unsaved changes in the schema editor. Do you really want to close "
+"it and discard your changes?"
+msgstr ""
+"Έχετε μη αποθηκευμένες αλλαγές στον επεξεργαστή σχήματος. Θέλετε πράγματι να "
+"τον κλείσετε και να απορρίψετε τις αλλαγές σας;"
+
+#: mainwindow.cpp:130
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "About User Feedback Console"
+msgstr "Σχετικά με την κονσόλα σχολίων χρηστών"
+
+#: mainwindow.cpp:130
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"Version: %1\n"
+"License: MIT\n"
+"Copyright ⓒ 2017 Volker Krause <vkrause@kde.org>"
+msgstr ""
+"Έκδοση: %1\n"
+"Άδεια: MIT\n"
+"Πνευματικά δικαιώματα ⓒ 2017 Volker Krause <vkrause@kde.org>"
+
+#: mainwindow.cpp:143
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"You have unsaved changes in the schema editor, do you really want to open "
+"another product and discard your changes?"
+msgstr ""
+"Έχετε μη αποθηκευμένες αλλαγές στον επεξεργαστή σχήματος. Θέλετε πράγματι να "
+"ανοίξετε άλλο προϊόν και να απορρίψετε τις αλλαγές σας;"
+
+#: mainwindow.cpp:172
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Usage ratio of the analytics view, survey editor and schema editor."
+msgstr ""
+"Αναλογία χρήσης της προβολής αναλυτικών στοιχείων, του επεξεργαστή ερευνών "
+"και του επεξεργαστή σχήματος."
+
+#: mainwindow.cpp:219
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Connection Failure"
+msgstr "Αποτυχία σύνδεσης"
+
+#: mainwindow.cpp:219
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Failed to connect to server: %1"
+msgstr "Η σύνδεση με τον εξυπηρετητή απέτυχε: %1"
+
+#: mainwindow.cpp:226
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Add New Product"
+msgstr "Προσθήκη νέου προϊόντος"
+
+#: mainwindow.cpp:226
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product Identifier:"
+msgstr "Αναγνωριστικό προϊόντος:"
+
+#: mainwindow.cpp:248
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Delete Product"
+msgstr "Διαγραφή προϊόντος"
+
+#: mainwindow.cpp:249
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Do you really want to delete product %1 with all its data?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε το προϊόν %1 μαζί με όλα τα δεδομένα του;"
+
+#: mainwindow.cpp:266
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Product"
+msgstr "Εισαγωγή προϊόντος"
+
+#: mainwindow.cpp:272 mainwindow.cpp:278 mainwindow.cpp:297
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Failed"
+msgstr "Η εισαγωγή απέτυχε"
+
+#: mainwindow.cpp:272 mainwindow.cpp:297
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Could not open file."
+msgstr "Αδύνατο το άνοιγμα του αρχείου."
+
+#: mainwindow.cpp:278
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import error: %1"
+msgstr "Σφάλμα εισαγωγής: %1"
+
+#: mainwindow.cpp:281
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product imported successfully."
+msgstr "Επιτυχής εισαγωγή προϊόντος."
+
+#: mainwindow.cpp:291
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Product"
+msgstr "Εξαγωγή προϊόντος"
+
+#: mainwindow.cpp:303
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Failed"
+msgstr "Η εξαγωγή απέτυχε"
+
+#: mainwindow.cpp:303
+#, qt-format
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export error: %1"
+msgstr "Σφάλμα εξαγωγής: %1"
+
+#: mainwindow.cpp:306
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Product exported successfully."
+msgstr "Επιτυχής εξαγωγή προϊόντος."
+
+#: mainwindow.cpp:355
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Unsaved Changes"
+msgstr "Μη αποθηκευμένες αλλαγές"
+
+#: mainwindow.cpp:356
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid ""
+"There are unsaved changes in the schema editor. Do you want to discard them "
+"and close the application?"
+msgstr ""
+"Υπάρχουν μη αποθηκευμένες αλλαγές στον επεξεργαστή σχήματος. Θέλετε να τις "
+"απορρίψετε και να κλείσετε την εφαρμογή;"
+
+#: mainwindow.ui:14
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "User Feedback Console"
+msgstr "Κονσόλα σχολίων χρηστών"
+
+#: mainwindow.ui:50
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&File"
+msgstr "&Αρχείο"
+
+#: mainwindow.ui:58
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Pro&ducts"
+msgstr "Προϊ&όντα"
+
+#: mainwindow.ui:67
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Survey"
+msgstr "&Έρευνα"
+
+#: mainwindow.ui:72
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Anal&ytics"
+msgstr "Ανα&λυτικά στοιχεία"
+
+#: mainwindow.ui:77
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Help"
+msgstr "&Βοήθεια"
+
+#: mainwindow.ui:85
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "S&chema"
+msgstr "&Σχήμα"
+
+#: mainwindow.ui:90
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Window"
+msgstr "&Παράθυρο"
+
+#: mainwindow.ui:95
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&View"
+msgstr "Π&ροβολή"
+
+#: mainwindow.ui:113
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Log Messages"
+msgstr "Μηνύματα καταγραφής"
+
+#: mainwindow.ui:132
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Products"
+msgstr "Προϊόντα"
+
+#: mainwindow.ui:160
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "View Toolbar"
+msgstr "Προβολή γραμμής εργαλείων"
+
+#: mainwindow.ui:186
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Connect to Server..."
+msgstr "&Σύνδεση με τον εξυπηρετητή..."
+
+#: mainwindow.ui:189
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Connect to analytics server."
+msgstr "Σύνδεση με τον εξυπηρετητή αναλυτικών στοιχείων."
+
+#: mainwindow.ui:192
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "F2"
+msgstr "F2"
+
+#: mainwindow.ui:200
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Quit"
+msgstr "Έ&ξοδος"
+
+#: mainwindow.ui:203
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Quit the user feedback console."
+msgstr "Έξοδος από την κονσόλα σχολίων χρηστών."
+
+#: mainwindow.ui:214
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Add Product..."
+msgstr "&Προσθήκη προϊόντος..."
+
+#: mainwindow.ui:217
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Add a new product."
+msgstr "Προσθήκη νέου προϊόντος."
+
+#: mainwindow.ui:225
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Delete Product"
+msgstr "&Διαγραφή προϊόντος"
+
+#: mainwindow.ui:228
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Delete product and all associated data."
+msgstr "Διαγραφή προϊόντος και όλων των συσχετισμένων δεδομένων."
+
+#: mainwindow.ui:236
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&About..."
+msgstr "&Σχετικά..."
+
+#: mainwindow.ui:239
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Information about this program."
+msgstr "Πληροφορίες σχετικά με το πρόγραμμα."
+
+#: mainwindow.ui:247
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Contribute..."
+msgstr "Σ&υνεισφορά..."
+
+#: mainwindow.ui:250
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Help to make this application better for you!"
+msgstr "Βοηθήστε να κάνουμε την εφαρμογή καλύτερη για σας!"
+
+#: mainwindow.ui:261
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Schema"
+msgstr "&Σχήμα"
+
+#: mainwindow.ui:264
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Edit product telemetry schema."
+msgstr "Επεξεργασία του σχήματος τηλεμετρίας του προϊόντος."
+
+#: mainwindow.ui:275
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "S&urveys"
+msgstr "&Έρευνες"
+
+#: mainwindow.ui:278
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Manage product surveys."
+msgstr "Διαχείριση ερευνών για το προϊόν."
+
+#: mainwindow.ui:289
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "&Analytics"
+msgstr "&Αναλυτικά στοιχεία"
+
+#: mainwindow.ui:292
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Analyze product telemetry."
+msgstr "Ανάλυση της τηλεμετρίας του προϊόντος."
+
+#: mainwindow.ui:300
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "User Manual..."
+msgstr "Εγχειρίδιο χρήστη..."
+
+#: mainwindow.ui:303
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Show the user manual"
+msgstr "Εμφάνιση του εγχειριδίου χρήσης"
+
+#: mainwindow.ui:311
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import Product..."
+msgstr "Εισαγωγή προϊόντος..."
+
+#: mainwindow.ui:314
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Import product settings and data."
+msgstr "Εισαγωγή ρυθμίσεων προϊόντος και δεδομένων."
+
+#: mainwindow.ui:322
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export Product..."
+msgstr "Εξαγωγή προϊόντος..."
+
+#: mainwindow.ui:325
+msgctxt "KUserFeedback::Console::MainWindow|"
+msgid "Export all product settings and data."
+msgstr "Εξαγωγή όλων των ρυθμίσεων και των δεδομένων του προϊόντος."
+
+#: model/aggregationeditormodel.cpp:61
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "<none>"
+msgstr "<κανένα>"
+
+#: model/aggregationeditormodel.cpp:91
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Name"
+msgstr "Όνομα"
+
+#: model/aggregationeditormodel.cpp:92
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Type"
+msgstr "Τύπος"
+
+#: model/aggregationeditormodel.cpp:93
+msgctxt "KUserFeedback::Console::AggregationEditorModel|"
+msgid "Element"
+msgstr "Στοιχείο"
+
+#: model/aggregationelementeditmodel.cpp:48
+msgctxt "KUserFeedback::Console::AggregationElementEditModel|"
+msgid "<new element>"
+msgstr "<νέο στοιχείο>"
+
+#: model/aggregationelementeditmodel.cpp:60
+msgctxt "KUserFeedback::Console::AggregationElementEditModel|"
+msgid "Element"
+msgstr "Στοιχείο"
+
+#: model/categoryaggregationmodel.cpp:103
+msgctxt "KUserFeedback::Console::CategoryAggregationModel|"
+msgid "[empty]"
+msgstr "[κενό]"
+
+#: model/datamodel.cpp:158
+msgctxt "KUserFeedback::Console::DataModel|"
+msgid "Timestamp"
+msgstr "Χρονική σφραγίδα"
+
+#: model/numericaggregationmodel.cpp:78
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Lower Extreme"
+msgstr "Κάτω ακραία τιμή"
+
+#: model/numericaggregationmodel.cpp:79
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Lower Quartile"
+msgstr "Κάτω τεταρτημόριο"
+
+#: model/numericaggregationmodel.cpp:80
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Median"
+msgstr "Διάμεσος"
+
+#: model/numericaggregationmodel.cpp:81
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Upper Quartile"
+msgstr "Άνω τεταρτημόριο"
+
+#: model/numericaggregationmodel.cpp:82
+msgctxt "KUserFeedback::Console::NumericAggregationModel|"
+msgid "Upper Extreme"
+msgstr "Άνω ακραία τιμή"
+
+#: model/productmodel.cpp:82
+msgctxt "KUserFeedback::Console::ProductModel|"
+msgid "Products"
+msgstr "Προϊόντα"
+
+#: model/ratiosetaggregationmodel.cpp:87
+msgctxt "KUserFeedback::Console::RatioSetAggregationModel|"
+msgid "[empty]"
+msgstr "[κενό]"
+
+#: model/schemamodel.cpp:145
+msgctxt "KUserFeedback::Console::SchemaModel|"
+msgid "Name"
+msgstr "Όνομα"
+
+#: model/schemamodel.cpp:146
+msgctxt "KUserFeedback::Console::SchemaModel|"
+msgid "Type"
+msgstr "Τύπος"
+
+#: model/surveymodel.cpp:110
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Name"
+msgstr "Όνομα"
+
+#: model/surveymodel.cpp:111
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "URL"
+msgstr "URL"
+
+#: model/surveymodel.cpp:112
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Active"
+msgstr "Ενεργή"
+
+#: model/surveymodel.cpp:113
+msgctxt "KUserFeedback::Console::SurveyModel|"
+msgid "Target"
+msgstr "Στόχευση"
+
+#: model/timeaggregationmodel.cpp:153
+msgctxt "KUserFeedback::Console::TimeAggregationModel|"
+msgid "Time"
+msgstr "Χρόνος"
+
+#: model/timeaggregationmodel.cpp:154
+msgctxt "KUserFeedback::Console::TimeAggregationModel|"
+msgid "Samples"
+msgstr "Δείγματα"
+
+#: schemaeditor/aggregationeditwidget.cpp:99
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Delete Aggregation"
+msgstr "Διαγραφή συγκέντρωσης"
+
+#: schemaeditor/aggregationeditwidget.cpp:100
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Do you want to delete the currently selected aggregation?"
+msgstr "Θέλετε να διαγράψετε την επιλεγμένη συγκέντρωση;"
+
+#: schemaeditor/aggregationeditwidget.ui:60
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Add"
+msgstr "&Προσθήκη"
+
+#: schemaeditor/aggregationeditwidget.ui:67
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Delete"
+msgstr "&Διαγραφή"
+
+#: schemaeditor/aggregationeditwidget.ui:83
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Add &Aggregation"
+msgstr "Προσθήκη &συγκέντρωσης"
+
+#: schemaeditor/aggregationeditwidget.ui:86
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Add a new aggregation."
+msgstr "Προσθήκη μιας νέας συγκέντρωσης."
+
+#: schemaeditor/aggregationeditwidget.ui:94
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "&Delete Aggregation"
+msgstr "&Διαγραφή συγκέντρωσης"
+
+#: schemaeditor/aggregationeditwidget.ui:97
+msgctxt "KUserFeedback::Console::AggregationEditWidget|"
+msgid "Delete the currently selected aggregation."
+msgstr "Διαγραφή της επιλεγμένης συγκέντρωσης."
+
+#: schemaeditor/schemaeditor.cpp:40
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Source Templates"
+msgstr "Πρότυπα πηγής"
+
+#: schemaeditor/schemaeditor.cpp:119
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export Schema"
+msgstr "Εξαγωγή σχήματος"
+
+#: schemaeditor/schemaeditor.cpp:125
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export Failed"
+msgstr "Η εξαγωγή απέτυχε"
+
+#: schemaeditor/schemaeditor.cpp:125 schemaeditor/schemaeditor.cpp:140
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Could not open file: %1"
+msgstr "Αδυναμία ανοίγματος αρχείου: %1"
+
+#: schemaeditor/schemaeditor.cpp:129
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema of %1 exported to %2."
+msgstr "Το σχήμα του %1 εξήχθη στο %2."
+
+#: schemaeditor/schemaeditor.cpp:134
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import Schema"
+msgstr "Εισαγωγή σχήματος"
+
+#: schemaeditor/schemaeditor.cpp:140 schemaeditor/schemaeditor.cpp:145
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import Failed"
+msgstr "Η εισαγωγή απέτυχε"
+
+#: schemaeditor/schemaeditor.cpp:145
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Selected file contains no valid product schema."
+msgstr "Το επιλεγμένο αρχείο δεν περιέχει έγκυρο σχήμα προϊόντος."
+
+#: schemaeditor/schemaeditor.cpp:153
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema of %1 imported from %2."
+msgstr "Το σχήμα του %1 εισήχθη από το %2."
+
+#: schemaeditor/schemaeditor.ui:33
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Schema"
+msgstr "Σχήμα"
+
+#: schemaeditor/schemaeditor.ui:38
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Aggregation"
+msgstr "Συγκέντρωση"
+
+#: schemaeditor/schemaeditor.ui:49
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Save Schema"
+msgstr "&Αποθήκευση σχήματος"
+
+#: schemaeditor/schemaeditor.ui:52
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Save changes to the product schema."
+msgstr "Αποθήκευση των αλλαγών στο σχήμα του προϊόντος."
+
+#: schemaeditor/schemaeditor.ui:60
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Import Schema..."
+msgstr "&Εισαγωγή σχήματος..."
+
+#: schemaeditor/schemaeditor.ui:63
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Import a schema for this product."
+msgstr "Εισαγωγή σχήματος για αυτό το προϊόν."
+
+#: schemaeditor/schemaeditor.ui:71
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "&Export Schema..."
+msgstr "Ε&ξαγωγή σχήματος..."
+
+#: schemaeditor/schemaeditor.ui:74
+msgctxt "KUserFeedback::Console::SchemaEditor|"
+msgid "Export the schema of this product."
+msgstr "Εξαγωγή του σχήματος αυτού του προϊόντος."
+
+#: schemaeditor/schemaeditwidget.cpp:72
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source"
+msgstr "Προσθήκη πηγής"
+
+#: schemaeditor/schemaeditwidget.cpp:72 schemaeditor/schemaeditwidget.cpp:81
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Name:"
+msgstr "Όνομα:"
+
+#: schemaeditor/schemaeditwidget.cpp:81
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source Element"
+msgstr "Προσθήκη στοιχείου πηγής"
+
+#: schemaeditor/schemaeditwidget.cpp:96
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete Source"
+msgstr "Διαγραφή πηγής"
+
+#: schemaeditor/schemaeditwidget.cpp:97
+#, qt-format
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid ""
+"Do you really want to delete the source '%1', and all recorded data for it?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε την πηγή «%1» και όλα τα δεδομένα που έχουν "
+"καταγραφεί για αυτήν;"
+
+#: schemaeditor/schemaeditwidget.cpp:102
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete Schema Entry"
+msgstr "Διαγραφή καταχώρισης σχήματος"
+
+#: schemaeditor/schemaeditwidget.cpp:103
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Do you really want to delete this entry, and all recorded data for it?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε αυτήν την καταχώριση και όλα τα δεδομένα που "
+"έχουν καταγραφεί για αυτήν;"
+
+#: schemaeditor/schemaeditwidget.ui:30
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "&Delete"
+msgstr "&Διαγραφή"
+
+#: schemaeditor/schemaeditwidget.ui:33
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Delete the selected element or entry."
+msgstr "Διαγραφή του επιλεγμένου στοιχείου ή της επιλεγμένης καταχώρισης."
+
+#: schemaeditor/schemaeditwidget.ui:36
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Del"
+msgstr "Del"
+
+#: schemaeditor/schemaeditwidget.ui:44
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add &Source..."
+msgstr "&Προσθήκη πηγής..."
+
+#: schemaeditor/schemaeditwidget.ui:47
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add a new data source."
+msgstr "Προσθήκη μιας νέας πηγής δεδομένων."
+
+#: schemaeditor/schemaeditwidget.ui:55
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add Source &Element..."
+msgstr "Προσθήκη &στοιχείου πηγής..."
+
+#: schemaeditor/schemaeditwidget.ui:58
+msgctxt "KUserFeedback::Console::SchemaEditWidget|"
+msgid "Add an element to a data source."
+msgstr "Προσθήκη στοιχείου σε μια πηγή δεδομένων."
+
+#: surveyeditor/surveydialog.ui:14
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "Survey"
+msgstr "Έρευνα"
+
+#: surveyeditor/surveydialog.ui:22
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "&Name:"
+msgstr "Ό&νομα:"
+
+#: surveyeditor/surveydialog.ui:35
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "&URL:"
+msgstr "&URL:"
+
+#: surveyeditor/surveydialog.ui:50
+msgctxt "KUserFeedback::Console::SurveyDialog|"
+msgid "Targeting e&xpression:"
+msgstr "Έ&κφραση στόχευσης:"
+
+#: surveyeditor/surveyeditor.cpp:105
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Delete Survey"
+msgstr "Διαγραφή έρευνας"
+
+#: surveyeditor/surveyeditor.cpp:106
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Do you really want to delete the selected survey?"
+msgstr "Θέλετε πράγματι να διαγραφεί η επιλεγμένη έρευνα;"
+
+#: surveyeditor/surveyeditor.ui:45
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Add Survey..."
+msgstr "&Προσθήκη έρευνας..."
+
+#: surveyeditor/surveyeditor.ui:48
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Add new survey."
+msgstr "Προσθήκη νέας έρευνας."
+
+#: surveyeditor/surveyeditor.ui:56
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Delete Survey"
+msgstr "&Διαγραφή έρευνας"
+
+#: surveyeditor/surveyeditor.ui:59
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Delete a survey."
+msgstr "Διαγραφή μιας έρευνας."
+
+#: surveyeditor/surveyeditor.ui:67
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "&Edit Survey..."
+msgstr "&Επεξεργασία έρευνας..."
+
+#: surveyeditor/surveyeditor.ui:70
+msgctxt "KUserFeedback::Console::SurveyEditor|"
+msgid "Edit the currently selected survey."
+msgstr "Επεξεργασία της επιλεγμένης έρευνας."

@@ -3,27 +3,27 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
 "X-Generator: Lokalize 24.12.0\n"
+"X-Qt-Contexts: true\n"
 
 #: core/applicationversionsource.cpp:21
 msgctxt "KUserFeedback::ApplicationVersionSource|"
 msgid "The version of the application."
-msgstr "Programmas versija."
+msgstr "Lietotnes versija."
 
 #: core/applicationversionsource.cpp:36
 msgctxt "KUserFeedback::ApplicationVersionSource|"
 msgid "Application version"
-msgstr "Programmas versija"
+msgstr "Lietotnes versija"
 
 #: core/auditloguicontroller.cpp:141
 msgctxt "KUserFeedback::AuditLogUiController|"
@@ -72,7 +72,7 @@ msgstr "Nosūtītie dati: <tt>%1</tt><br/><br/>"
 #: core/compilerinfosource.cpp:20
 msgctxt "KUserFeedback::CompilerInfoSource|"
 msgid "The compiler used to build this application."
-msgstr "Programmas būvējumam izmantotais kompilators."
+msgstr "Lietotnes būvējumam izmantotais kompilators."
 
 #: core/compilerinfosource.cpp:53
 msgctxt "KUserFeedback::CompilerInfoSource|"
@@ -126,7 +126,7 @@ msgid ""
 "Share basic system information such as the version of the application and "
 "the operating system"
 msgstr ""
-"Dalīties ar sistēmas pamatinformāciju, piemēram, programmas un "
+"Dalīties ar sistēmas pamatinformāciju, piemēram, lietotnes un "
 "operētājsistēmas versiju"
 
 #: core/feedbackconfiguicontroller.cpp:149
@@ -136,7 +136,7 @@ msgid ""
 "application"
 msgstr ""
 "Dalīties ar sistēmas pamatinformāciju un pamata statistiku, cik bieži "
-"lietojat programmu"
+"lietojat lietotni"
 
 #: core/feedbackconfiguicontroller.cpp:153
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
@@ -144,7 +144,7 @@ msgid ""
 "Share basic statistics on how often you use the application, as well as more "
 "detailed information about your system"
 msgstr ""
-"Dalīties ar pamata statistiku, cik bieži lietojat programmu, kā arī sniegt "
+"Dalīties ar pamata statistiku, cik bieži lietojat lietotni, kā arī sniegt "
 "sīkāku informāciju par sistēmu"
 
 #: core/feedbackconfiguicontroller.cpp:157
@@ -154,7 +154,7 @@ msgid ""
 "features of the application are used."
 msgstr ""
 "Dalīties ar sīkāku informāciju par sistēmu un statistiku, cik bieži "
-"izmantojat atsevišķas programmas iespējas."
+"izmantojat atsevišķas lietotnes iespējas."
 
 #: core/feedbackconfiguicontroller.cpp:168
 #, qt-format
@@ -204,7 +204,7 @@ msgstr "Nepiedalīties lietojamības aptaujās"
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
 msgid ""
 "Participate in surveys about the application not more than four times a year"
-msgstr "Piedalīties aptaujās par programmu ne biežāk kā četras reizes gadā"
+msgstr "Piedalīties aptaujās par lietotni ne biežāk kā četras reizes gadā"
 
 #: core/feedbackconfiguicontroller.cpp:241
 msgctxt "KUserFeedback::FeedbackConfigUiController|"
@@ -212,7 +212,7 @@ msgid ""
 "Participate in surveys about the application whenever one is available (they "
 "can be deferred or skipped)"
 msgstr ""
-"Piedalīties aptaujās par programmu ikreiz, kad tāda ir pieejama (no tām "
+"Piedalīties aptaujās par lietotni ikreiz, kad tāda ir pieejama (no tām "
 "iespējams atteikties vai kādu izlaist)"
 
 #: core/feedbackconfiguicontroller.cpp:248
@@ -280,7 +280,7 @@ msgstr "QPA informācija"
 #: core/qtversionsource.cpp:21
 msgctxt "KUserFeedback::QtVersionSource|"
 msgid "The Qt version used by this application."
-msgstr "Programmas izmantotā „Qt“ versija."
+msgstr "Lietotnes izmantotā „Qt“ versija."
 
 #: core/qtversionsource.cpp:33
 msgctxt "KUserFeedback::QtVersionSource|"
@@ -300,7 +300,7 @@ msgstr "Ekrāna parametri"
 #: core/startcountsource.cpp:31
 msgctxt "KUserFeedback::StartCountSource|"
 msgid "How often the application has been started."
-msgstr "Cik bieži tiek palaista programma."
+msgstr "Cik bieži tiek palaista lietotne."
 
 #: core/startcountsource.cpp:46
 msgctxt "KUserFeedback::StartCountSource|"
@@ -310,7 +310,7 @@ msgstr "Palaišanu skaits"
 #: core/usagetimesource.cpp:31
 msgctxt "KUserFeedback::UsageTimeSource|"
 msgid "The total amount of time the application has been used."
-msgstr "Kopējais programmas izmantošanas ilgums."
+msgstr "Kopējais lietotnes izmantošanas ilgums."
 
 #: core/usagetimesource.cpp:46
 msgctxt "KUserFeedback::UsageTimeSource|"
@@ -395,7 +395,7 @@ msgstr "Piedalīties aptaujās"
 #: widgets/notificationpopup.cpp:67
 msgctxt "KUserFeedback::NotificationPopup|"
 msgid "Help us make this application better!"
-msgstr "Palīdziet programmu padarīt labāku!"
+msgstr "Palīdziet lietotni padarīt labāku!"
 
 #: widgets/notificationpopup.cpp:68
 msgctxt "KUserFeedback::NotificationPopup|"
@@ -403,7 +403,7 @@ msgid ""
 "You can help us improving this application by sharing statistics and "
 "participate in surveys."
 msgstr ""
-"Varat mums palīdzēt uzlabot šo programmu, daloties ar lietošanas statistiku "
+"Varat mums palīdzēt uzlabot šo lietotni, daloties ar lietošanas statistiku "
 "un piedaloties aptaujās."
 
 #: widgets/notificationpopup.cpp:70
@@ -439,7 +439,7 @@ msgid ""
 "application in a survey."
 msgstr ""
 "Lūdzu, veltiet dažas minūtes sava laika atgriezeniskās saites sniegšanai "
-"aptaujas formā par šo programmu."
+"aptaujas formā par šo lietotni."
 
 #: widgets/notificationpopup.cpp:88
 #, qt-format
@@ -462,13 +462,12 @@ msgid ""
 "The widget style used by the application, and information about the used "
 "color scheme."
 msgstr ""
-"Programmas izmantotais logrīku stils un informācija par izmantoto krāsu "
-"shēmu."
+"Lietotnes izmantotais logrīku stils un informācija par izmantoto krāsu shēmu."
 
 #: widgets/styleinfosource.cpp:37
 msgctxt "KUserFeedback::StyleInfoSource|"
 msgid "Application style"
-msgstr "Programmas stils"
+msgstr "Lietotnes stils"
 
 #~ msgctxt "KUserFeedback::NotificationPopup|"
 #~ msgid "Contribute..."

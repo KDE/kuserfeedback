@@ -6,7 +6,7 @@
 
 #include "auditloguicontroller.h"
 
-#include <provider.h>
+#include "provider.h"
 
 #include <QAbstractListModel>
 #include <QDateTime>

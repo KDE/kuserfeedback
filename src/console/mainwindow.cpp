@@ -10,14 +10,14 @@
 #include "helpcontroller.h"
 #include "connectdialog.h"
 
-#include <jobs/handshakejob.h>
-#include <jobs/productexportjob.h>
-#include <jobs/productimportjob.h>
-#include <model/productmodel.h>
+#include "jobs/handshakejob.h"
+#include "jobs/productexportjob.h"
+#include "jobs/productimportjob.h"
+#include "model/productmodel.h"
 
-#include <rest/restapi.h>
-#include <rest/restclient.h>
-#include <rest/serverinfo.h>
+#include "rest/restapi.h"
+#include "rest/restclient.h"
+#include "rest/serverinfo.h"
 
 #include <provider/widgets/feedbackconfigdialog.h>
 #include <provider/widgets/notificationpopup.h>

@@ -7,7 +7,7 @@
 #include "connectdialog.h"
 #include "ui_connectdialog.h"
 
-#include <rest/serverinfo.h>
+#include "rest/serverinfo.h"
 
 #include <QDebug>
 #include <QIcon>
